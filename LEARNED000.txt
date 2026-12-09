@@ -1,0 +1,4865 @@
+{
+  "format": "LEARNED000",
+  "routes": [
+    {
+      "destination": {
+        "x": 340782.6875,
+        "y": 1252.2373046875,
+        "z": -2149.86474609375
+      },
+      "destinationRadius": 20,
+      "failures": 0,
+      "gain": -0.5458984375,
+      "id": "R1565",
+      "kind": "jump",
+      "length": 80.22412109375,
+      "name": "Barrier (jump over)",
+      "observed": 1,
+      "obstacle": "Barrier (jump over)",
+      "obstaclePos": {
+        "x": 340739.34375,
+        "y": 1258.1341552734375,
+        "z": -2192.92529296875
+      },
+      "radius": 14,
+      "reversible": false,
+      "score": 1.5,
+      "side": 0,
+      "source": "player",
+      "start": {
+        "x": 340727.59375,
+        "y": 1252.783203125,
+        "z": -2208.1767578125
+      },
+      "steps": [
+        {
+          "label": "where the player started jumping",
+          "mode": "walk",
+          "position": {
+            "x": 340727.59375,
+            "y": 1252.783203125,
+            "z": -2208.1767578125
+          }
+        },
+        {
+          "mode": "jump",
+          "position": {
+            "x": 340782.6875,
+            "y": 1252.2373046875,
+            "z": -2149.86474609375
+          }
+        }
+      ],
+      "successes": 1,
+      "uses": 1
+    },
+    {
+      "destination": {
+        "x": 340891.78125,
+        "y": 1251.78515625,
+        "z": -1151.4696044921875
+      },
+      "destinationRadius": 20,
+      "failures": 0,
+      "gain": 0.186767578125,
+      "id": "R1568",
+      "kind": "around",
+      "length": 46.00109374523163,
+      "name": "Wall / corner (walk around)",
+      "observed": 1,
+      "obstacle": "Wall / corner (walk around)",
+      "obstaclePos": {
+        "x": 340846.5625,
+        "y": 1253.890380859375,
+        "z": -1141.56396484375
+      },
+      "radius": 14,
+      "reversible": true,
+      "score": 1,
+      "side": 1,
+      "source": "player",
+      "start": {
+        "x": 340848.8125,
+        "y": 1251.598388671875,
+        "z": -1140.095703125
+      },
+      "steps": [
+        {
+          "mode": "walk",
+          "position": {
+            "x": 340848.8125,
+            "y": 1251.598388671875,
+            "z": -1140.095703125
+          }
+        },
+        {
+          "mode": "walk",
+          "position": {
+            "x": 340851.8125,
+            "y": 1251.60400390625,
+            "z": -1142.489013671875
+          }
+        },
+        {
+          "mode": "walk",
+          "position": {
+            "x": 340870.78125,
+            "y": 1251.402587890625,
+            "z": -1147.6463623046875
+          }
+        },
+        {
+          "mode": "walk",
+          "position": {
+            "x": 340874.8125,
+            "y": 1251.5484619140625,
+            "z": -1147.79345703125
+          }
+        },
+        {
+          "mode": "walk",
+          "position": {
+            "x": 340880.84375,
+            "y": 1251.7138671875,
+            "z": -1146.333251953125
+          }
+        },
+        {
+          "mode": "walk",
+          "position": {
+            "x": 340882.78125,
+            "y": 1251.7763671875,
+            "z": -1146.4189453125
+          }
+        },
+        {
+          "mode": "walk",
+          "position": {
+            "x": 340891.78125,
+            "y": 1251.78515625,
+            "z": -1151.4696044921875
+          }
+        }
+      ],
+      "successes": 0,
+      "uses": 0
+    },
+    {
+      "destination": {
+        "x": 340808.9375,
+        "y": 1266.656005859375,
+        "z": -974.8077392578125
+      },
+      "destinationRadius": 20,
+      "failures": 0,
+      "gain": 14.8759765625,
+      "id": "R1569",
+      "kind": "jump",
+      "length": 42.440269470214844,
+      "name": "Elevated terrain (climb)",
+      "observed": 1,
+      "obstacle": "Elevated terrain (climb)",
+      "obstaclePos": {
+        "x": 340826.78125,
+        "y": 1259.218017578125,
+        "z": -966.0572509765625
+      },
+      "radius": 14,
+      "reversible": false,
+      "score": 1,
+      "side": 0,
+      "source": "player",
+      "start": {
+        "x": 340844.625,
+        "y": 1251.780029296875,
+        "z": -957.3067626953125
+      },
+      "steps": [
+        {
+          "label": "where the player started jumping",
+          "mode": "walk",
+          "position": {
+            "x": 340844.625,
+            "y": 1251.780029296875,
+            "z": -957.3067626953125
+          }
+        },
+        {
+          "mode": "jump",
+          "position": {
+            "x": 340808.9375,
+            "y": 1266.656005859375,
+            "z": -974.8077392578125
+          }
+        }
+      ],
+      "successes": 0,
+      "uses": 0
+    },
+    {
+      "destination": {
+        "x": 340602.84375,
+        "y": 1251.81689453125,
+        "z": -1275.2681884765625
+      },
+      "destinationRadius": 20,
+      "failures": 0,
+      "gain": 0.3255615234375,
+      "id": "R1570",
+      "kind": "jump",
+      "length": 587.5408554077148,
+      "name": "Barrier (jump over)",
+      "observed": 1,
+      "obstacle": "Barrier (jump over)",
+      "obstaclePos": {
+        "x": 340748.78125,
+        "y": 1256.01318359375,
+        "z": -977.8900146484375
+      },
+      "radius": 14,
+      "reversible": false,
+      "score": 1,
+      "side": 0,
+      "source": "player",
+      "start": {
+        "x": 340748.84375,
+        "y": 1251.4913330078125,
+        "z": -973.314697265625
+      },
+      "steps": [
+        {
+          "label": "where the player started jumping",
+          "mode": "walk",
+          "position": {
+            "x": 340748.84375,
+            "y": 1251.4913330078125,
+            "z": -973.314697265625
+          }
+        },
+        {
+          "mode": "jump",
+          "position": {
+            "x": 340647.625,
+            "y": 1252.360595703125,
+            "z": -1019.0858764648438
+          }
+        },
+        {
+          "mode": "jumprepeat",
+          "position": {
+            "x": 340798.625,
+            "y": 1252.18115234375,
+            "z": -1223.6187744140625
+          }
+        },
+        {
+          "mode": "jump",
+          "position": {
+            "x": 340717.34375,
+            "y": 1251.9857177734375,
+            "z": -1292.35546875
+          }
+        },
+        {
+          "mode": "jump",
+          "position": {
+            "x": 340602.84375,
+            "y": 1251.81689453125,
+            "z": -1275.2681884765625
+          }
+        }
+      ],
+      "successes": 0,
+      "uses": 0
+    },
+    {
+      "destination": {
+        "x": 339268.5625,
+        "y": 1248.79150390625,
+        "z": -2549.139404296875
+      },
+      "destinationRadius": 20,
+      "failures": 0,
+      "gain": 0.303955078125,
+      "id": "R1571",
+      "kind": "around",
+      "length": 69.62322521209717,
+      "name": "Wall / corner (walk around)",
+      "observed": 1,
+      "obstacle": "Wall / corner (walk around)",
+      "obstaclePos": {
+        "x": 339264.78125,
+        "y": 1250.7469482421875,
+        "z": -2551.03369140625
+      },
+      "radius": 14,
+      "reversible": true,
+      "score": 1,
+      "side": 1,
+      "source": "player",
+      "start": {
+        "x": 339265.8125,
+        "y": 1248.487548828125,
+        "z": -2605.63232421875
+      },
+      "steps": [
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339265.8125,
+            "y": 1248.487548828125,
+            "z": -2605.63232421875
+          }
+        },
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339257.59375,
+            "y": 1248.8250732421875,
+            "z": -2598.6044921875
+          }
+        },
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339251.65625,
+            "y": 1248.2120361328125,
+            "z": -2587.341064453125
+          }
+        },
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339249.5625,
+            "y": 1248.1485595703125,
+            "z": -2575.091064453125
+          }
+        },
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339252.34375,
+            "y": 1248.2769775390625,
+            "z": -2563.37353515625
+          }
+        },
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339268.5625,
+            "y": 1248.79150390625,
+            "z": -2549.139404296875
+          }
+        }
+      ],
+      "successes": 0,
+      "uses": 0
+    },
+    {
+      "destination": {
+        "x": 340025.96875,
+        "y": 1251.0609130859375,
+        "z": -1571.275390625
+      },
+      "destinationRadius": 20,
+      "failures": 0,
+      "gain": -0.918212890625,
+      "id": "R1572",
+      "kind": "jump",
+      "length": 85.1548080444336,
+      "name": "Barrier (jump over)",
+      "observed": 1,
+      "obstacle": "Barrier (jump over)",
+      "obstaclePos": {
+        "x": 339991.8125,
+        "y": 1254.8642578125,
+        "z": -1503.2620849609375
+      },
+      "radius": 14,
+      "reversible": false,
+      "score": 1,
+      "side": 0,
+      "source": "player",
+      "start": {
+        "x": 339985.84375,
+        "y": 1251.9791259765625,
+        "z": -1496.1722412109375
+      },
+      "steps": [
+        {
+          "label": "where the player started jumping",
+          "mode": "walk",
+          "position": {
+            "x": 339985.84375,
+            "y": 1251.9791259765625,
+            "z": -1496.1722412109375
+          }
+        },
+        {
+          "mode": "jump",
+          "position": {
+            "x": 340025.96875,
+            "y": 1251.0609130859375,
+            "z": -1571.275390625
+          }
+        }
+      ],
+      "successes": 0,
+      "uses": 0
+    },
+    {
+      "destination": {
+        "x": 340245.71875,
+        "y": 1251.0869140625,
+        "z": -1555.287841796875
+      },
+      "destinationRadius": 20,
+      "failures": 0,
+      "gain": -1.409912109375,
+      "id": "R1573",
+      "kind": "jump",
+      "length": 83.43518829345703,
+      "name": "Barrier (jump over)",
+      "observed": 1,
+      "obstacle": "Barrier (jump over)",
+      "obstaclePos": {
+        "x": 340232.78125,
+        "y": 1253.947021484375,
+        "z": -1553.0321044921875
+      },
+      "radius": 14,
+      "reversible": false,
+      "score": 1,
+      "side": 0,
+      "source": "player",
+      "start": {
+        "x": 340162.9375,
+        "y": 1252.496826171875,
+        "z": -1544.9578857421875
+      },
+      "steps": [
+        {
+          "label": "where the player started jumping",
+          "mode": "walk",
+          "position": {
+            "x": 340162.9375,
+            "y": 1252.496826171875,
+            "z": -1544.9578857421875
+          }
+        },
+        {
+          "mode": "jump",
+          "position": {
+            "x": 340245.71875,
+            "y": 1251.0869140625,
+            "z": -1555.287841796875
+          }
+        }
+      ],
+      "successes": 0,
+      "uses": 0
+    },
+    {
+      "destination": {
+        "x": 340377.0625,
+        "y": 1268.8394775390625,
+        "z": -1572.1524658203125
+      },
+      "destinationRadius": 20,
+      "failures": 0,
+      "gain": 16.926513671875,
+      "id": "R1574",
+      "kind": "jump",
+      "length": 50.84422588348389,
+      "name": "Elevated terrain (climb)",
+      "observed": 1,
+      "obstacle": "Elevated terrain (climb)",
+      "obstaclePos": {
+        "x": 340368.9375,
+        "y": 1252.9129638671875,
+        "z": -1577.95166015625
+      },
+      "radius": 14,
+      "reversible": false,
+      "score": 1,
+      "side": 0,
+      "source": "player",
+      "start": {
+        "x": 340342.90625,
+        "y": 1251.9129638671875,
+        "z": -1587.6558837890625
+      },
+      "steps": [
+        {
+          "label": "where the player started jumping",
+          "mode": "walk",
+          "position": {
+            "x": 340342.90625,
+            "y": 1251.9129638671875,
+            "z": -1587.6558837890625
+          }
+        },
+        {
+          "mode": "jump",
+          "position": {
+            "x": 340380.9375,
+            "y": 1269.965576171875,
+            "z": -1569.32421875
+          }
+        },
+        {
+          "mode": "jump",
+          "position": {
+            "x": 340377.0625,
+            "y": 1268.8394775390625,
+            "z": -1572.1524658203125
+          }
+        }
+      ],
+      "successes": 0,
+      "uses": 0
+    },
+    {
+      "destination": {
+        "x": 340623.25,
+        "y": 1256.7591552734375,
+        "z": -1561.815673828125
+      },
+      "destinationRadius": 20,
+      "failures": 0,
+      "gain": 5.06787109375,
+      "id": "R1575",
+      "kind": "jump",
+      "length": 216.76473999023438,
+      "name": "Elevated terrain (climb)",
+      "observed": 1,
+      "obstacle": "Elevated terrain (climb)",
+      "obstaclePos": {
+        "x": 340520.71875,
+        "y": 1254.2252197265625,
+        "z": -1596.8536376953125
+      },
+      "radius": 14,
+      "reversible": false,
+      "score": 1,
+      "side": 0,
+      "source": "player",
+      "start": {
+        "x": 340418.1875,
+        "y": 1251.6912841796875,
+        "z": -1631.8916015625
+      },
+      "steps": [
+        {
+          "label": "where the player started jumping",
+          "mode": "walk",
+          "position": {
+            "x": 340418.1875,
+            "y": 1251.6912841796875,
+            "z": -1631.8916015625
+          }
+        },
+        {
+          "mode": "jumprepeat",
+          "position": {
+            "x": 340623.25,
+            "y": 1256.7591552734375,
+            "z": -1561.815673828125
+          }
+        }
+      ],
+      "successes": 0,
+      "uses": 0
+    },
+    {
+      "destination": {
+        "x": 340780.78125,
+        "y": 1271.6138916015625,
+        "z": -1482.8177490234375
+      },
+      "destinationRadius": 20,
+      "failures": 0,
+      "gain": 6.466796875,
+      "id": "R1576",
+      "kind": "jump",
+      "length": 83.37256622314453,
+      "name": "Elevated terrain (climb)",
+      "observed": 1,
+      "obstacle": "Elevated terrain (climb)",
+      "obstaclePos": {
+        "x": 340722.65625,
+        "y": 1269.7088623046875,
+        "z": -1517.01416015625
+      },
+      "radius": 14,
+      "reversible": false,
+      "score": 1,
+      "side": 0,
+      "source": "player",
+      "start": {
+        "x": 340710.375,
+        "y": 1265.1470947265625,
+        "z": -1527.0006103515625
+      },
+      "steps": [
+        {
+          "label": "where the player started jumping",
+          "mode": "walk",
+          "position": {
+            "x": 340710.375,
+            "y": 1265.1470947265625,
+            "z": -1527.0006103515625
+          }
+        },
+        {
+          "mode": "jump",
+          "position": {
+            "x": 340780.78125,
+            "y": 1271.6138916015625,
+            "z": -1482.8177490234375
+          }
+        }
+      ],
+      "successes": 0,
+      "uses": 0
+    },
+    {
+      "destination": {
+        "x": 340905.25,
+        "y": 1287.5206298828125,
+        "z": -1577.6141357421875
+      },
+      "destinationRadius": 20,
+      "failures": 0,
+      "gain": 15.90673828125,
+      "id": "R1577",
+      "kind": "jump",
+      "length": 260.55094146728516,
+      "name": "Elevated terrain (climb)",
+      "observed": 1,
+      "obstacle": "Elevated terrain (climb)",
+      "obstaclePos": {
+        "x": 340843,
+        "y": 1279.5672607421875,
+        "z": -1530.2159423828125
+      },
+      "radius": 14,
+      "reversible": false,
+      "score": 1,
+      "side": 0,
+      "source": "player",
+      "start": {
+        "x": 340780.78125,
+        "y": 1271.6138916015625,
+        "z": -1482.8177490234375
+      },
+      "steps": [
+        {
+          "label": "where the player started jumping",
+          "mode": "walk",
+          "position": {
+            "x": 340780.78125,
+            "y": 1271.6138916015625,
+            "z": -1482.8177490234375
+          }
+        },
+        {
+          "mode": "jump",
+          "position": {
+            "x": 340937.1875,
+            "y": 1274.072265625,
+            "z": -1479.4625244140625
+          }
+        },
+        {
+          "mode": "jump",
+          "position": {
+            "x": 340905.25,
+            "y": 1287.5206298828125,
+            "z": -1577.6141357421875
+          }
+        }
+      ],
+      "successes": 0,
+      "uses": 0
+    },
+    {
+      "destination": {
+        "x": 340938.28125,
+        "y": 1285.4110107421875,
+        "z": -1870.7232666015625
+      },
+      "destinationRadius": 20,
+      "failures": 0,
+      "gain": -2.1287841796875,
+      "id": "R1578",
+      "kind": "jump",
+      "length": 228.09703063964844,
+      "name": "Barrier (jump over)",
+      "observed": 1,
+      "obstacle": "Barrier (jump over)",
+      "obstaclePos": {
+        "x": 340949.21875,
+        "y": 1289.031982421875,
+        "z": -1651.3411865234375
+      },
+      "radius": 14,
+      "reversible": false,
+      "score": 1,
+      "side": 0,
+      "source": "player",
+      "start": {
+        "x": 340947.625,
+        "y": 1287.539794921875,
+        "z": -1642.82763671875
+      },
+      "steps": [
+        {
+          "label": "where the player started jumping",
+          "mode": "walk",
+          "position": {
+            "x": 340947.625,
+            "y": 1287.539794921875,
+            "z": -1642.82763671875
+          }
+        },
+        {
+          "mode": "jumprepeat",
+          "position": {
+            "x": 340938.28125,
+            "y": 1285.4110107421875,
+            "z": -1870.7232666015625
+          }
+        }
+      ],
+      "successes": 0,
+      "uses": 0
+    },
+    {
+      "destination": {
+        "x": 339496.90625,
+        "y": 1251.9312744140625,
+        "z": -1554.9931640625
+      },
+      "destinationRadius": 20,
+      "failures": 0,
+      "gain": 0.077392578125,
+      "id": "R1579",
+      "kind": "around",
+      "length": 6.3439003229141235,
+      "name": "Wall / corner (walk around)",
+      "observed": 1,
+      "obstacle": "Wall / corner (walk around)",
+      "obstaclePos": {
+        "x": 339497.96875,
+        "y": 1252.8538818359375,
+        "z": -1553.5479736328125
+      },
+      "radius": 14,
+      "reversible": true,
+      "score": 1,
+      "side": 1,
+      "source": "player",
+      "start": {
+        "x": 339491.6875,
+        "y": 1251.8538818359375,
+        "z": -1557.19140625
+      },
+      "steps": [
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339491.6875,
+            "y": 1251.8538818359375,
+            "z": -1557.19140625
+          }
+        },
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339493.5625,
+            "y": 1251.907470703125,
+            "z": -1555.1400146484375
+          }
+        },
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339495.90625,
+            "y": 1251.91796875,
+            "z": -1555.6082763671875
+          }
+        },
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339496.90625,
+            "y": 1251.9312744140625,
+            "z": -1554.9931640625
+          }
+        }
+      ],
+      "successes": 0,
+      "uses": 0
+    },
+    {
+      "destination": {
+        "x": 339491.6875,
+        "y": 1251.8538818359375,
+        "z": -1557.19140625
+      },
+      "destinationRadius": 20,
+      "failures": 0,
+      "gain": -0.5062255859375,
+      "id": "R1580",
+      "kind": "jump",
+      "length": 284.97876739501953,
+      "name": "Barrier (jump over)",
+      "observed": 1,
+      "obstacle": "Barrier (jump over)",
+      "obstaclePos": {
+        "x": 339632.9375,
+        "y": 1256.293701171875,
+        "z": -1624.96728515625
+      },
+      "radius": 14,
+      "reversible": false,
+      "score": 1,
+      "side": 0,
+      "source": "player",
+      "start": {
+        "x": 339646.5625,
+        "y": 1252.360107421875,
+        "z": -1633.85302734375
+      },
+      "steps": [
+        {
+          "label": "where the player started jumping",
+          "mode": "walk",
+          "position": {
+            "x": 339646.5625,
+            "y": 1252.360107421875,
+            "z": -1633.85302734375
+          }
+        },
+        {
+          "mode": "jumprepeat",
+          "position": {
+            "x": 339468.28125,
+            "y": 1251.93212890625,
+            "z": -1499.8389892578125
+          }
+        },
+        {
+          "mode": "jump",
+          "position": {
+            "x": 339491.6875,
+            "y": 1251.8538818359375,
+            "z": -1557.19140625
+          }
+        }
+      ],
+      "successes": 0,
+      "uses": 0
+    },
+    {
+      "destination": {
+        "x": 339514.0625,
+        "y": 1264.2574462890625,
+        "z": -1563.0797119140625
+      },
+      "destinationRadius": 20,
+      "failures": 0,
+      "gain": 7.8226318359375,
+      "id": "R1581",
+      "kind": "around",
+      "length": 17.13870531320572,
+      "name": "Wall / corner (walk around)",
+      "observed": 1,
+      "obstacle": "Wall / corner (walk around)",
+      "obstaclePos": {
+        "x": 339509.75,
+        "y": 1262.8577880859375,
+        "z": -1563.6173095703125
+      },
+      "radius": 14,
+      "reversible": true,
+      "score": 1,
+      "side": -1,
+      "source": "player",
+      "start": {
+        "x": 339504.59375,
+        "y": 1256.434814453125,
+        "z": -1558.0267333984375
+      },
+      "steps": [
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339504.59375,
+            "y": 1256.434814453125,
+            "z": -1558.0267333984375
+          }
+        },
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339513.40625,
+            "y": 1264.22705078125,
+            "z": -1565.58984375
+          }
+        },
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339514.09375,
+            "y": 1264.234375,
+            "z": -1565.5440673828125
+          }
+        },
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339514.0625,
+            "y": 1264.2574462890625,
+            "z": -1563.0797119140625
+          }
+        }
+      ],
+      "successes": 0,
+      "uses": 0
+    },
+    {
+      "destination": {
+        "x": 339514.125,
+        "y": 1264.355224609375,
+        "z": -1561.77392578125
+      },
+      "destinationRadius": 20,
+      "failures": 0,
+      "gain": -2.347900390625,
+      "id": "R1582",
+      "kind": "around",
+      "length": 7.619397878646851,
+      "name": "Wall / corner (walk around)",
+      "observed": 1,
+      "obstacle": "Wall / corner (walk around)",
+      "obstaclePos": {
+        "x": 339512.15625,
+        "y": 1266.2347412109375,
+        "z": -1559.59375
+      },
+      "radius": 14,
+      "reversible": true,
+      "score": 1,
+      "side": 1,
+      "source": "player",
+      "start": {
+        "x": 339512.625,
+        "y": 1266.703125,
+        "z": -1556.427978515625
+      },
+      "steps": [
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339512.625,
+            "y": 1266.703125,
+            "z": -1556.427978515625
+          }
+        },
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339515.65625,
+            "y": 1264.304931640625,
+            "z": -1559.8704833984375
+          }
+        },
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339514.125,
+            "y": 1264.355224609375,
+            "z": -1561.77392578125
+          }
+        }
+      ],
+      "successes": 0,
+      "uses": 0
+    },
+    {
+      "destination": {
+        "x": 339509.28125,
+        "y": 1269.5582275390625,
+        "z": -1552.98388671875
+      },
+      "destinationRadius": 20,
+      "failures": 0,
+      "gain": -6.3284912109375,
+      "id": "R1583",
+      "kind": "around",
+      "length": 14.628896951675415,
+      "name": "Wall / corner (walk around)",
+      "observed": 1,
+      "obstacle": "Wall / corner (walk around)",
+      "obstaclePos": {
+        "x": 339508.40625,
+        "y": 1273.1439208984375,
+        "z": -1550.017333984375
+      },
+      "radius": 14,
+      "reversible": true,
+      "score": 1,
+      "side": 1,
+      "source": "player",
+      "start": {
+        "x": 339501.65625,
+        "y": 1275.88671875,
+        "z": -1547.771728515625
+      },
+      "steps": [
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339501.65625,
+            "y": 1275.88671875,
+            "z": -1547.771728515625
+          }
+        },
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339501.84375,
+            "y": 1275.8865966796875,
+            "z": -1545.4713134765625
+          }
+        },
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339509.28125,
+            "y": 1269.5582275390625,
+            "z": -1552.98388671875
+          }
+        }
+      ],
+      "successes": 0,
+      "uses": 0
+    },
+    {
+      "destination": {
+        "x": 339504.875,
+        "y": 1278.8348388671875,
+        "z": -1555.599853515625
+      },
+      "destinationRadius": 20,
+      "failures": 0,
+      "gain": 2.90625,
+      "id": "R1584",
+      "kind": "around",
+      "length": 8.119709849357605,
+      "name": "Wall / corner (walk around)",
+      "observed": 1,
+      "obstacle": "Wall / corner (walk around)",
+      "obstaclePos": {
+        "x": 339503.5625,
+        "y": 1277.2431640625,
+        "z": -1552.5731201171875
+      },
+      "radius": 14,
+      "reversible": true,
+      "score": 1,
+      "side": -1,
+      "source": "player",
+      "start": {
+        "x": 339502.5625,
+        "y": 1275.9285888671875,
+        "z": -1549.6546630859375
+      },
+      "steps": [
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339502.5625,
+            "y": 1275.9285888671875,
+            "z": -1549.6546630859375
+          }
+        },
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339503.34375,
+            "y": 1276.189208984375,
+            "z": -1551.55078125
+          }
+        },
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339502.34375,
+            "y": 1276.5560302734375,
+            "z": -1552.242919921875
+          }
+        },
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339504.875,
+            "y": 1278.8348388671875,
+            "z": -1555.599853515625
+          }
+        }
+      ],
+      "successes": 0,
+      "uses": 0
+    },
+    {
+      "destination": {
+        "x": 339546,
+        "y": 1287.8984375,
+        "z": -1546.0062255859375
+      },
+      "destinationRadius": 20,
+      "failures": 0,
+      "gain": 0,
+      "id": "R1585",
+      "kind": "around",
+      "length": 32.54823899269104,
+      "name": "Wall / corner (walk around)",
+      "observed": 1,
+      "obstacle": "Wall / corner (walk around)",
+      "obstaclePos": {
+        "x": 339548.8125,
+        "y": 1291.6627197265625,
+        "z": -1545.310791015625
+      },
+      "radius": 14,
+      "reversible": true,
+      "score": 1,
+      "side": 1,
+      "source": "player",
+      "start": {
+        "x": 339523.6875,
+        "y": 1287.8984375,
+        "z": -1559.2021484375
+      },
+      "steps": [
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339523.6875,
+            "y": 1287.8984375,
+            "z": -1559.2021484375
+          }
+        },
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339543.15625,
+            "y": 1287.8984375,
+            "z": -1546.36328125
+          }
+        },
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339548.4375,
+            "y": 1287.89404296875,
+            "z": -1544.2364501953125
+          }
+        },
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339547.8125,
+            "y": 1287.8980712890625,
+            "z": -1543.8638916015625
+          }
+        },
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339546,
+            "y": 1287.8984375,
+            "z": -1546.0062255859375
+          }
+        }
+      ],
+      "successes": 0,
+      "uses": 0
+    },
+    {
+      "destination": {
+        "x": 339545.96875,
+        "y": 1287.8984375,
+        "z": -1546.3729248046875
+      },
+      "destinationRadius": 20,
+      "failures": 0,
+      "gain": 0,
+      "id": "R1586",
+      "kind": "around",
+      "length": 7.579967379570007,
+      "name": "Wall / corner (walk around)",
+      "observed": 1,
+      "obstacle": "Wall / corner (walk around)",
+      "obstaclePos": {
+        "x": 339545.46875,
+        "y": 1291.686279296875,
+        "z": -1541.3271484375
+      },
+      "radius": 14,
+      "reversible": true,
+      "score": 1,
+      "side": 1,
+      "source": "player",
+      "start": {
+        "x": 339543.46875,
+        "y": 1287.8984375,
+        "z": -1541.62255859375
+      },
+      "steps": [
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339543.46875,
+            "y": 1287.8984375,
+            "z": -1541.62255859375
+          }
+        },
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339545.71875,
+            "y": 1287.8984375,
+            "z": -1543.082763671875
+          }
+        },
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339544.40625,
+            "y": 1287.8983154296875,
+            "z": -1545.5391845703125
+          }
+        },
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339544.9375,
+            "y": 1287.8984375,
+            "z": -1546.4752197265625
+          }
+        },
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339545.96875,
+            "y": 1287.8984375,
+            "z": -1546.3729248046875
+          }
+        }
+      ],
+      "successes": 0,
+      "uses": 0
+    },
+    {
+      "destination": {
+        "x": 339558,
+        "y": 1287.8985595703125,
+        "z": -1529.2130126953125
+      },
+      "destinationRadius": 20,
+      "failures": 0,
+      "gain": 0.0040283203125,
+      "id": "R1587",
+      "kind": "around",
+      "length": 18.506099045276642,
+      "name": "Wall / corner (walk around)",
+      "observed": 1,
+      "obstacle": "Wall / corner (walk around)",
+      "obstaclePos": {
+        "x": 339553.375,
+        "y": 1294.643798828125,
+        "z": -1534.0682373046875
+      },
+      "radius": 14,
+      "reversible": true,
+      "score": 1,
+      "side": 1,
+      "source": "player",
+      "start": {
+        "x": 339543.90625,
+        "y": 1287.89453125,
+        "z": -1540.65576171875
+      },
+      "steps": [
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339543.90625,
+            "y": 1287.89453125,
+            "z": -1540.65576171875
+          }
+        },
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339544.1875,
+            "y": 1287.893310546875,
+            "z": -1539.7554931640625
+          }
+        },
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339552.15625,
+            "y": 1287.8984375,
+            "z": -1532.121337890625
+          }
+        },
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339558,
+            "y": 1287.8985595703125,
+            "z": -1529.2130126953125
+          }
+        }
+      ],
+      "successes": 0,
+      "uses": 0
+    },
+    {
+      "destination": {
+        "x": 339596.1875,
+        "y": 1287.8984375,
+        "z": -1516.5443115234375
+      },
+      "destinationRadius": 20,
+      "failures": 0,
+      "gain": 0,
+      "id": "R1588",
+      "kind": "around",
+      "length": 42.98102951049805,
+      "name": "Wall / corner (walk around)",
+      "observed": 1,
+      "obstacle": "Wall / corner (walk around)",
+      "obstaclePos": {
+        "x": 339598.40625,
+        "y": 1290.212890625,
+        "z": -1516.0374755859375
+      },
+      "radius": 14,
+      "reversible": true,
+      "score": 1,
+      "side": -1,
+      "source": "player",
+      "start": {
+        "x": 339566.625,
+        "y": 1287.8984375,
+        "z": -1530.2806396484375
+      },
+      "steps": [
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339566.625,
+            "y": 1287.8984375,
+            "z": -1530.2806396484375
+          }
+        },
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339574.84375,
+            "y": 1287.8984375,
+            "z": -1534.022705078125
+          }
+        },
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339582.875,
+            "y": 1287.8984375,
+            "z": -1535.8466796875
+          }
+        },
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339590.0625,
+            "y": 1287.8983154296875,
+            "z": -1532.4720458984375
+          }
+        },
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339594.125,
+            "y": 1287.8984375,
+            "z": -1527.936767578125
+          }
+        },
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339596.21875,
+            "y": 1287.8985595703125,
+            "z": -1520.6051025390625
+          }
+        },
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339596.1875,
+            "y": 1287.8984375,
+            "z": -1516.5443115234375
+          }
+        }
+      ],
+      "successes": 0,
+      "uses": 0
+    },
+    {
+      "destination": {
+        "x": 339595.1875,
+        "y": 1288.6263427734375,
+        "z": -1513.88525390625
+      },
+      "destinationRadius": 20,
+      "failures": 0,
+      "gain": -14.3192138671875,
+      "id": "R1589",
+      "kind": "around",
+      "length": 28.69719159603119,
+      "name": "Wall / corner (walk around)",
+      "observed": 1,
+      "obstacle": "Wall / corner (walk around)",
+      "obstaclePos": {
+        "x": 339580.1875,
+        "y": 1302.8511962890625,
+        "z": -1498.8597412109375
+      },
+      "radius": 14,
+      "reversible": true,
+      "score": 1,
+      "side": -1,
+      "source": "player",
+      "start": {
+        "x": 339582.03125,
+        "y": 1302.945556640625,
+        "z": -1496.236328125
+      },
+      "steps": [
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339582.03125,
+            "y": 1302.945556640625,
+            "z": -1496.236328125
+          }
+        },
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339580.40625,
+            "y": 1302.62353515625,
+            "z": -1498.23486328125
+          }
+        },
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339580.375,
+            "y": 1301.87353515625,
+            "z": -1499.53662109375
+          }
+        },
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339583.28125,
+            "y": 1298.6292724609375,
+            "z": -1503.0689697265625
+          }
+        },
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339585.25,
+            "y": 1297.3876953125,
+            "z": -1504.256103515625
+          }
+        },
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339595.1875,
+            "y": 1288.6263427734375,
+            "z": -1513.88525390625
+          }
+        }
+      ],
+      "successes": 0,
+      "uses": 0
+    },
+    {
+      "destination": {
+        "x": 340420.15625,
+        "y": 1252.2568359375,
+        "z": -2227.666748046875
+      },
+      "destinationRadius": 20,
+      "failures": 0,
+      "gain": 0.3956298828125,
+      "id": "R1590",
+      "kind": "jump",
+      "length": 475.37095642089844,
+      "name": "Barrier (jump over)",
+      "observed": 1,
+      "obstacle": "Barrier (jump over)",
+      "obstaclePos": {
+        "x": 340669.5625,
+        "y": 1258.6065673828125,
+        "z": -2101.146484375
+      },
+      "radius": 14,
+      "reversible": false,
+      "score": 1,
+      "side": 0,
+      "source": "player",
+      "start": {
+        "x": 340728.125,
+        "y": 1251.8612060546875,
+        "z": -2068.979736328125
+      },
+      "steps": [
+        {
+          "label": "where the player started jumping",
+          "mode": "walk",
+          "position": {
+            "x": 340728.125,
+            "y": 1251.8612060546875,
+            "z": -2068.979736328125
+          }
+        },
+        {
+          "mode": "jump",
+          "position": {
+            "x": 340649,
+            "y": 1251.7794189453125,
+            "z": -1967.3714599609375
+          }
+        },
+        {
+          "mode": "jumprepeat",
+          "position": {
+            "x": 340420.15625,
+            "y": 1252.2568359375,
+            "z": -2227.666748046875
+          }
+        }
+      ],
+      "successes": 0,
+      "uses": 0
+    },
+    {
+      "destination": {
+        "x": 340413.78125,
+        "y": 1251.6405029296875,
+        "z": -2228.509033203125
+      },
+      "destinationRadius": 20,
+      "failures": 0,
+      "gain": 0.466064453125,
+      "id": "R1591",
+      "kind": "around",
+      "length": 156.30573749542236,
+      "name": "Wall / corner (walk around)",
+      "observed": 1,
+      "obstacle": "Wall / corner (walk around)",
+      "obstaclePos": {
+        "x": 340287.5,
+        "y": 1252.0001220703125,
+        "z": -2310.314697265625
+      },
+      "radius": 14,
+      "reversible": true,
+      "score": 1,
+      "side": -1,
+      "source": "player",
+      "start": {
+        "x": 340287.1875,
+        "y": 1251.1744384765625,
+        "z": -2308.40087890625
+      },
+      "steps": [
+        {
+          "mode": "walk",
+          "position": {
+            "x": 340287.1875,
+            "y": 1251.1744384765625,
+            "z": -2308.40087890625
+          }
+        },
+        {
+          "mode": "walk",
+          "position": {
+            "x": 340314.15625,
+            "y": 1251,
+            "z": -2307.74267578125
+          }
+        },
+        {
+          "mode": "walk",
+          "position": {
+            "x": 340322.1875,
+            "y": 1250.9998779296875,
+            "z": -2304.16162109375
+          }
+        },
+        {
+          "mode": "walk",
+          "position": {
+            "x": 340356.34375,
+            "y": 1250.9989013671875,
+            "z": -2264.844970703125
+          }
+        },
+        {
+          "mode": "walk",
+          "position": {
+            "x": 340363.34375,
+            "y": 1251.1146240234375,
+            "z": -2257.91748046875
+          }
+        },
+        {
+          "mode": "walk",
+          "position": {
+            "x": 340370.8125,
+            "y": 1251.311279296875,
+            "z": -2252.51953125
+          }
+        },
+        {
+          "mode": "walk",
+          "position": {
+            "x": 340394.53125,
+            "y": 1251.60546875,
+            "z": -2237.417724609375
+          }
+        },
+        {
+          "mode": "walk",
+          "position": {
+            "x": 340402.375,
+            "y": 1251.62890625,
+            "z": -2232.947998046875
+          }
+        },
+        {
+          "mode": "walk",
+          "position": {
+            "x": 340413.78125,
+            "y": 1251.6405029296875,
+            "z": -2228.509033203125
+          }
+        }
+      ],
+      "successes": 0,
+      "uses": 0
+    },
+    {
+      "destination": {
+        "x": 340194.84375,
+        "y": 1274.9688720703125,
+        "z": -1579.0306396484375
+      },
+      "destinationRadius": 20,
+      "failures": 0,
+      "gain": 22.8365478515625,
+      "id": "R1592",
+      "kind": "jump",
+      "length": 355.0469055175781,
+      "name": "Elevated terrain (climb)",
+      "observed": 1,
+      "obstacle": "Elevated terrain (climb)",
+      "obstaclePos": {
+        "x": 340396.53125,
+        "y": 1255.2879638671875,
+        "z": -1778.68701171875
+      },
+      "radius": 14,
+      "reversible": false,
+      "score": 1,
+      "side": 0,
+      "source": "player",
+      "start": {
+        "x": 340448.34375,
+        "y": 1252.13232421875,
+        "z": -1826.567626953125
+      },
+      "steps": [
+        {
+          "label": "where the player started jumping",
+          "mode": "walk",
+          "position": {
+            "x": 340448.34375,
+            "y": 1252.13232421875,
+            "z": -1826.567626953125
+          }
+        },
+        {
+          "mode": "jumprepeat",
+          "position": {
+            "x": 340194.84375,
+            "y": 1274.9688720703125,
+            "z": -1579.0306396484375
+          }
+        }
+      ],
+      "successes": 0,
+      "uses": 0
+    },
+    {
+      "destination": {
+        "x": 339888.75,
+        "y": 1252.7208251953125,
+        "z": -1533.01953125
+      },
+      "destinationRadius": 20,
+      "failures": 0,
+      "gain": -15.8140869140625,
+      "id": "R1593",
+      "kind": "jump",
+      "length": 277.8832092285156,
+      "name": "Barrier (jump over)",
+      "observed": 1,
+      "obstacle": "Barrier (jump over)",
+      "obstaclePos": {
+        "x": 340161.3125,
+        "y": 1271.9281005859375,
+        "z": -1566.693603515625
+      },
+      "radius": 14,
+      "reversible": false,
+      "score": 1,
+      "side": 0,
+      "source": "player",
+      "start": {
+        "x": 340163.84375,
+        "y": 1268.534912109375,
+        "z": -1568.9698486328125
+      },
+      "steps": [
+        {
+          "label": "where the player started jumping",
+          "mode": "walk",
+          "position": {
+            "x": 340163.84375,
+            "y": 1268.534912109375,
+            "z": -1568.9698486328125
+          }
+        },
+        {
+          "mode": "jumprepeat",
+          "position": {
+            "x": 339888.75,
+            "y": 1252.7208251953125,
+            "z": -1533.01953125
+          }
+        }
+      ],
+      "successes": 0,
+      "uses": 0
+    },
+    {
+      "destination": {
+        "x": 339806.90625,
+        "y": 1258.26220703125,
+        "z": -1948.7828369140625
+      },
+      "destinationRadius": 20,
+      "failures": 0,
+      "gain": 6.066162109375,
+      "id": "R1594",
+      "kind": "jump",
+      "length": 289.4964294433594,
+      "name": "Elevated terrain (climb)",
+      "observed": 1,
+      "obstacle": "Elevated terrain (climb)",
+      "obstaclePos": {
+        "x": 339803.34375,
+        "y": 1254.9383544921875,
+        "z": -1757.63623046875
+      },
+      "radius": 14,
+      "reversible": false,
+      "score": 1,
+      "side": 0,
+      "source": "player",
+      "start": {
+        "x": 339804.46875,
+        "y": 1252.196044921875,
+        "z": -1659.3602294921875
+      },
+      "steps": [
+        {
+          "label": "where the player started jumping",
+          "mode": "walk",
+          "position": {
+            "x": 339804.46875,
+            "y": 1252.196044921875,
+            "z": -1659.3602294921875
+          }
+        },
+        {
+          "mode": "jumprepeat",
+          "position": {
+            "x": 339806.90625,
+            "y": 1258.26220703125,
+            "z": -1948.7828369140625
+          }
+        }
+      ],
+      "successes": 0,
+      "uses": 0
+    },
+    {
+      "destination": {
+        "x": 339774.28125,
+        "y": 1251.333984375,
+        "z": -2141.255859375
+      },
+      "destinationRadius": 20,
+      "failures": 0,
+      "gain": -6.939453125,
+      "id": "R1595",
+      "kind": "jump",
+      "length": 175.40292358398438,
+      "name": "Barrier (jump over)",
+      "observed": 1,
+      "obstacle": "Barrier (jump over)",
+      "obstaclePos": {
+        "x": 339790.5625,
+        "y": 1259.2734375,
+        "z": -1979.4241943359375
+      },
+      "radius": 14,
+      "reversible": false,
+      "score": 1,
+      "side": 0,
+      "source": "player",
+      "start": {
+        "x": 339791.8125,
+        "y": 1258.2734375,
+        "z": -1966.8692626953125
+      },
+      "steps": [
+        {
+          "label": "where the player started jumping",
+          "mode": "walk",
+          "position": {
+            "x": 339791.8125,
+            "y": 1258.2734375,
+            "z": -1966.8692626953125
+          }
+        },
+        {
+          "mode": "jump",
+          "position": {
+            "x": 339774.28125,
+            "y": 1251.333984375,
+            "z": -2141.255859375
+          }
+        }
+      ],
+      "successes": 0,
+      "uses": 0
+    },
+    {
+      "destination": {
+        "x": 339926.65625,
+        "y": 1251.6812744140625,
+        "z": -1511.48291015625
+      },
+      "destinationRadius": 20,
+      "failures": 0,
+      "gain": 0.1944580078125,
+      "id": "R1600",
+      "kind": "around",
+      "length": 11.578779339790344,
+      "name": "Wall / corner (walk around)",
+      "observed": 1,
+      "obstacle": "Wall / corner (walk around)",
+      "obstaclePos": {
+        "x": 339904.21875,
+        "y": 1256.234375,
+        "z": -1410.4766845703125
+      },
+      "radius": 14,
+      "reversible": true,
+      "score": 1,
+      "side": 1,
+      "source": "player",
+      "start": {
+        "x": 339922.3125,
+        "y": 1251.48681640625,
+        "z": -1520.87939453125
+      },
+      "steps": [
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339922.3125,
+            "y": 1251.48681640625,
+            "z": -1520.87939453125
+          }
+        },
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339922.4375,
+            "y": 1251.629638671875,
+            "z": -1516.9295654296875
+          }
+        },
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339923.21875,
+            "y": 1251.6434326171875,
+            "z": -1515.9283447265625
+          }
+        },
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339924.625,
+            "y": 1251.6214599609375,
+            "z": -1515.99267578125
+          }
+        },
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339926.65625,
+            "y": 1251.6812744140625,
+            "z": -1511.48291015625
+          }
+        }
+      ],
+      "successes": 0,
+      "uses": 0
+    },
+    {
+      "destination": {
+        "x": 339927.1875,
+        "y": 1251.69873046875,
+        "z": -1510.219970703125
+      },
+      "destinationRadius": 20,
+      "failures": 0,
+      "gain": -0.74267578125,
+      "id": "R1601",
+      "kind": "around",
+      "length": 36.671180725097656,
+      "name": "Wall / corner (walk around)",
+      "observed": 1,
+      "obstacle": "Wall / corner (walk around)",
+      "obstaclePos": {
+        "x": 339903.96875,
+        "y": 1256.6654052734375,
+        "z": -1410.6951904296875
+      },
+      "radius": 14,
+      "reversible": true,
+      "score": 1,
+      "side": 1,
+      "source": "player",
+      "start": {
+        "x": 339924.25,
+        "y": 1252.44140625,
+        "z": -1475.743896484375
+      },
+      "steps": [
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339924.25,
+            "y": 1252.44140625,
+            "z": -1475.743896484375
+          }
+        },
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339924.25,
+            "y": 1252.4375,
+            "z": -1481.0450439453125
+          }
+        },
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339922.8125,
+            "y": 1252.2713623046875,
+            "z": -1484.7855224609375
+          }
+        },
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339930.03125,
+            "y": 1251.779052734375,
+            "z": -1502.9130859375
+          }
+        },
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339927.1875,
+            "y": 1251.69873046875,
+            "z": -1510.219970703125
+          }
+        }
+      ],
+      "successes": 0,
+      "uses": 0
+    },
+    {
+      "destination": {
+        "x": 339875.96875,
+        "y": 1256.2640380859375,
+        "z": -1343.8521728515625
+      },
+      "destinationRadius": 20,
+      "failures": 0,
+      "gain": 0.135009765625,
+      "id": "R1602",
+      "kind": "around",
+      "length": 38.16427493095398,
+      "name": "Wall / corner (walk around)",
+      "observed": 1,
+      "obstacle": "Wall / corner (walk around)",
+      "obstaclePos": {
+        "x": 339873.6875,
+        "y": 1258.3206787109375,
+        "z": -1345.8697509765625
+      },
+      "radius": 14,
+      "reversible": true,
+      "score": 1,
+      "side": -1,
+      "source": "player",
+      "start": {
+        "x": 339859.09375,
+        "y": 1256.1290283203125,
+        "z": -1373.962890625
+      },
+      "steps": [
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339859.09375,
+            "y": 1256.1290283203125,
+            "z": -1373.962890625
+          }
+        },
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339861.21875,
+            "y": 1256.1201171875,
+            "z": -1372.326416015625
+          }
+        },
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339863.625,
+            "y": 1256.088623046875,
+            "z": -1371.7222900390625
+          }
+        },
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339871.65625,
+            "y": 1256.0562744140625,
+            "z": -1365.282958984375
+          }
+        },
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339873.375,
+            "y": 1256.060302734375,
+            "z": -1363.2261962890625
+          }
+        },
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339876.625,
+            "y": 1256.123291015625,
+            "z": -1354.3577880859375
+          }
+        },
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339876.59375,
+            "y": 1256.224365234375,
+            "z": -1346.4317626953125
+          }
+        },
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339875.96875,
+            "y": 1256.2640380859375,
+            "z": -1343.8521728515625
+          }
+        }
+      ],
+      "successes": 0,
+      "uses": 0
+    },
+    {
+      "destination": {
+        "x": 339871.5,
+        "y": 1260.425048828125,
+        "z": -1334.3719482421875
+      },
+      "destinationRadius": 20,
+      "failures": 0,
+      "gain": -4.4510498046875,
+      "id": "R1603",
+      "kind": "around",
+      "length": 18.572688579559326,
+      "name": "Wall / corner (walk around)",
+      "observed": 1,
+      "obstacle": "Wall / corner (walk around)",
+      "obstaclePos": {
+        "x": 339864.8125,
+        "y": 1265.945556640625,
+        "z": -1320.8404541015625
+      },
+      "radius": 14,
+      "reversible": true,
+      "score": 1,
+      "side": -1,
+      "source": "player",
+      "start": {
+        "x": 339866.34375,
+        "y": 1264.8760986328125,
+        "z": -1317.7791748046875
+      },
+      "steps": [
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339866.34375,
+            "y": 1264.8760986328125,
+            "z": -1317.7791748046875
+          }
+        },
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339868.34375,
+            "y": 1264.86181640625,
+            "z": -1321.6143798828125
+          }
+        },
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339868.625,
+            "y": 1263.7669677734375,
+            "z": -1328.0859375
+          }
+        },
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339871.5,
+            "y": 1260.425048828125,
+            "z": -1334.3719482421875
+          }
+        }
+      ],
+      "successes": 0,
+      "uses": 0
+    },
+    {
+      "destination": {
+        "x": 339915.375,
+        "y": 1255.572509765625,
+        "z": -1335.8675537109375
+      },
+      "destinationRadius": 20,
+      "failures": 0,
+      "gain": -0.0191650390625,
+      "id": "R1604",
+      "kind": "around",
+      "length": 13.053313851356506,
+      "name": "Wall / corner (walk around)",
+      "observed": 1,
+      "obstacle": "Wall / corner (walk around)",
+      "obstaclePos": {
+        "x": 339932.9375,
+        "y": 1259.1702880859375,
+        "z": -1352.9669189453125
+      },
+      "radius": 14,
+      "reversible": true,
+      "score": 1,
+      "side": 1,
+      "source": "player",
+      "start": {
+        "x": 339903.5625,
+        "y": 1255.5916748046875,
+        "z": -1333.793212890625
+      },
+      "steps": [
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339903.5625,
+            "y": 1255.5916748046875,
+            "z": -1333.793212890625
+          }
+        },
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339911.09375,
+            "y": 1255.474609375,
+            "z": -1332.6883544921875
+          }
+        },
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339912.34375,
+            "y": 1255.472412109375,
+            "z": -1333.051025390625
+          }
+        },
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339915.375,
+            "y": 1255.572509765625,
+            "z": -1335.8675537109375
+          }
+        }
+      ],
+      "successes": 0,
+      "uses": 0
+    },
+    {
+      "destination": {
+        "x": 339932.90625,
+        "y": 1255.4271240234375,
+        "z": -1350.58349609375
+      },
+      "destinationRadius": 20,
+      "failures": 0,
+      "gain": -0.1427001953125,
+      "id": "R1605",
+      "kind": "around",
+      "length": 22.011247634887695,
+      "name": "Wall / corner (walk around)",
+      "observed": 1,
+      "obstacle": "Wall / corner (walk around)",
+      "obstaclePos": {
+        "x": 339932.75,
+        "y": 1260.7706298828125,
+        "z": -1353.1182861328125
+      },
+      "radius": 14,
+      "reversible": true,
+      "score": 1,
+      "side": 1,
+      "source": "player",
+      "start": {
+        "x": 339916.875,
+        "y": 1255.56982421875,
+        "z": -1335.97705078125
+      },
+      "steps": [
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339916.875,
+            "y": 1255.56982421875,
+            "z": -1335.97705078125
+          }
+        },
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339918.34375,
+            "y": 1255.5634765625,
+            "z": -1336.1029052734375
+          }
+        },
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339932.90625,
+            "y": 1255.4271240234375,
+            "z": -1350.58349609375
+          }
+        }
+      ],
+      "successes": 0,
+      "uses": 0
+    },
+    {
+      "destination": {
+        "x": 339931.84375,
+        "y": 1255.558349609375,
+        "z": -1349.5164794921875
+      },
+      "destinationRadius": 20,
+      "failures": 0,
+      "gain": -0.004150390625,
+      "id": "R1606",
+      "kind": "around",
+      "length": 8.402305245399475,
+      "name": "Wall / corner (walk around)",
+      "observed": 1,
+      "obstacle": "Wall / corner (walk around)",
+      "obstaclePos": {
+        "x": 339925.5625,
+        "y": 1256.55859375,
+        "z": -1352.328125
+      },
+      "radius": 14,
+      "reversible": true,
+      "score": 1,
+      "side": 1,
+      "source": "player",
+      "start": {
+        "x": 339924.5625,
+        "y": 1255.5625,
+        "z": -1346.6749267578125
+      },
+      "steps": [
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339924.5625,
+            "y": 1255.5625,
+            "z": -1346.6749267578125
+          }
+        },
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339927.375,
+            "y": 1255.5625,
+            "z": -1346.594482421875
+          }
+        },
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339929.46875,
+            "y": 1255.55859375,
+            "z": -1348.14990234375
+          }
+        },
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339931,
+            "y": 1255.55859375,
+            "z": -1348.355224609375
+          }
+        },
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339931.84375,
+            "y": 1255.558349609375,
+            "z": -1349.5164794921875
+          }
+        }
+      ],
+      "successes": 0,
+      "uses": 0
+    },
+    {
+      "destination": {
+        "x": 339738.40625,
+        "y": 1252.862060546875,
+        "z": -1452.6236572265625
+      },
+      "destinationRadius": 20,
+      "failures": 0,
+      "gain": -0.7864990234375,
+      "id": "R1607",
+      "kind": "around",
+      "length": 78.34180355072021,
+      "name": "Wall / corner (walk around)",
+      "observed": 1,
+      "obstacle": "Wall / corner (walk around)",
+      "obstaclePos": {
+        "x": 339667.59375,
+        "y": 1255.8316650390625,
+        "z": -1471.2791748046875
+      },
+      "radius": 14,
+      "reversible": true,
+      "score": 1,
+      "side": -1,
+      "source": "player",
+      "start": {
+        "x": 339666.375,
+        "y": 1253.6485595703125,
+        "z": -1473.091796875
+      },
+      "steps": [
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339666.375,
+            "y": 1253.6485595703125,
+            "z": -1473.091796875
+          }
+        },
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339680.6875,
+            "y": 1253.1407470703125,
+            "z": -1475.8587646484375
+          }
+        },
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339686.15625,
+            "y": 1253.1517333984375,
+            "z": -1472.5194091796875
+          }
+        },
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339702.46875,
+            "y": 1253.1484375,
+            "z": -1471.18505859375
+          }
+        },
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339713.40625,
+            "y": 1253.1553955078125,
+            "z": -1468.7113037109375
+          }
+        },
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339722.6875,
+            "y": 1253.17578125,
+            "z": -1463.0335693359375
+          }
+        },
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339730.5625,
+            "y": 1253.15380859375,
+            "z": -1457.193115234375
+          }
+        },
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339738.40625,
+            "y": 1252.862060546875,
+            "z": -1452.6236572265625
+          }
+        }
+      ],
+      "successes": 0,
+      "uses": 0
+    },
+    {
+      "destination": {
+        "x": 339620.8125,
+        "y": 1253.6138916015625,
+        "z": -1552.21240234375
+      },
+      "destinationRadius": 20,
+      "failures": 0,
+      "gain": 0.7042236328125,
+      "id": "R1608",
+      "kind": "around",
+      "length": 42.9809513092041,
+      "name": "Wall / corner (walk around)",
+      "observed": 1,
+      "obstacle": "Wall / corner (walk around)",
+      "obstaclePos": {
+        "x": 339620.0625,
+        "y": 1258.4237060546875,
+        "z": -1553.978759765625
+      },
+      "radius": 14,
+      "reversible": true,
+      "score": 1,
+      "side": 1,
+      "source": "player",
+      "start": {
+        "x": 339590.125,
+        "y": 1252.90966796875,
+        "z": -1566.441162109375
+      },
+      "steps": [
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339590.125,
+            "y": 1252.90966796875,
+            "z": -1566.441162109375
+          }
+        },
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339591.3125,
+            "y": 1253.0784912109375,
+            "z": -1557.743408203125
+          }
+        },
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339601.25,
+            "y": 1253.140625,
+            "z": -1550.6588134765625
+          }
+        },
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339608.78125,
+            "y": 1253.1405029296875,
+            "z": -1547.30224609375
+          }
+        },
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339617.84375,
+            "y": 1253.1405029296875,
+            "z": -1548.769775390625
+          }
+        },
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339620.8125,
+            "y": 1253.6138916015625,
+            "z": -1552.21240234375
+          }
+        }
+      ],
+      "successes": 0,
+      "uses": 0
+    },
+    {
+      "destination": {
+        "x": 339372.28125,
+        "y": 1253.4002685546875,
+        "z": -1788.8341064453125
+      },
+      "destinationRadius": 20,
+      "failures": 0,
+      "gain": 0.4521484375,
+      "id": "R1609",
+      "kind": "jump",
+      "length": 85.83180236816406,
+      "name": "Barrier (jump over)",
+      "observed": 1,
+      "obstacle": "Barrier (jump over)",
+      "obstaclePos": {
+        "x": 339439.375,
+        "y": 1255.62109375,
+        "z": -1740.0343017578125
+      },
+      "radius": 14,
+      "reversible": false,
+      "score": 1,
+      "side": 0,
+      "source": "player",
+      "start": {
+        "x": 339441.75,
+        "y": 1252.9481201171875,
+        "z": -1738.4259033203125
+      },
+      "steps": [
+        {
+          "label": "where the player started jumping",
+          "mode": "walk",
+          "position": {
+            "x": 339441.75,
+            "y": 1252.9481201171875,
+            "z": -1738.4259033203125
+          }
+        },
+        {
+          "mode": "jump",
+          "position": {
+            "x": 339372.28125,
+            "y": 1253.4002685546875,
+            "z": -1788.8341064453125
+          }
+        }
+      ],
+      "successes": 0,
+      "uses": 0
+    },
+    {
+      "destination": {
+        "x": 339620.125,
+        "y": 1251.599853515625,
+        "z": -1798.0194091796875
+      },
+      "destinationRadius": 20,
+      "failures": 0,
+      "gain": 0.0841064453125,
+      "id": "R1610",
+      "kind": "around",
+      "length": 36.23489189147949,
+      "name": "Wall / corner (walk around)",
+      "observed": 1,
+      "obstacle": "Wall / corner (walk around)",
+      "obstaclePos": {
+        "x": 339618.96875,
+        "y": 1252.79345703125,
+        "z": -1806.06640625
+      },
+      "radius": 14,
+      "reversible": true,
+      "score": 1,
+      "side": -1,
+      "source": "player",
+      "start": {
+        "x": 339592.28125,
+        "y": 1251.5157470703125,
+        "z": -1775.248779296875
+      },
+      "steps": [
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339592.28125,
+            "y": 1251.5157470703125,
+            "z": -1775.248779296875
+          }
+        },
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339600.125,
+            "y": 1251.515625,
+            "z": -1784.3232421875
+          }
+        },
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339620.125,
+            "y": 1251.599853515625,
+            "z": -1798.0194091796875
+          }
+        }
+      ],
+      "successes": 0,
+      "uses": 0
+    },
+    {
+      "destination": {
+        "x": 339707.84375,
+        "y": 1255.0018310546875,
+        "z": -1899.318359375
+      },
+      "destinationRadius": 20,
+      "failures": 0,
+      "gain": 3.1239013671875,
+      "id": "R1611",
+      "kind": "around",
+      "length": 127.85276889801025,
+      "name": "Wall / corner (walk around)",
+      "observed": 1,
+      "obstacle": "Wall / corner (walk around)",
+      "obstaclePos": {
+        "x": 339700.8125,
+        "y": 1253.337890625,
+        "z": -1893.76416015625
+      },
+      "radius": 14,
+      "reversible": true,
+      "score": 1,
+      "side": 1,
+      "source": "player",
+      "start": {
+        "x": 339630.3125,
+        "y": 1251.8779296875,
+        "z": -1803.9732666015625
+      },
+      "steps": [
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339630.3125,
+            "y": 1251.8779296875,
+            "z": -1803.9732666015625
+          }
+        },
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339641.375,
+            "y": 1251.87646484375,
+            "z": -1807.6978759765625
+          }
+        },
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339651.8125,
+            "y": 1251.9085693359375,
+            "z": -1812.4266357421875
+          }
+        },
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339660,
+            "y": 1251.8494873046875,
+            "z": -1821.468505859375
+          }
+        },
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339666.21875,
+            "y": 1251.6953125,
+            "z": -1831.651123046875
+          }
+        },
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339676.1875,
+            "y": 1252.0157470703125,
+            "z": -1853.8128662109375
+          }
+        },
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339681.96875,
+            "y": 1251.946533203125,
+            "z": -1864.5517578125
+          }
+        },
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339689.0625,
+            "y": 1251.6573486328125,
+            "z": -1874.242919921875
+          }
+        },
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339704.1875,
+            "y": 1251.9215087890625,
+            "z": -1891.8779296875
+          }
+        },
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339707.84375,
+            "y": 1255.0018310546875,
+            "z": -1899.318359375
+          }
+        }
+      ],
+      "successes": 0,
+      "uses": 0
+    },
+    {
+      "destination": {
+        "x": 339809.875,
+        "y": 1251.485595703125,
+        "z": -2144.908203125
+      },
+      "destinationRadius": 20,
+      "failures": 0,
+      "gain": -4.628173828125,
+      "id": "R1612",
+      "kind": "jump",
+      "length": 237.4468116760254,
+      "name": "Barrier (jump over)",
+      "observed": 1,
+      "obstacle": "Barrier (jump over)",
+      "obstaclePos": {
+        "x": 339775.75,
+        "y": 1259.1224365234375,
+        "z": -2010.7308349609375
+      },
+      "radius": 14,
+      "reversible": false,
+      "score": 1,
+      "side": 0,
+      "source": "player",
+      "start": {
+        "x": 339771.28125,
+        "y": 1256.11376953125,
+        "z": -1997.5867919921875
+      },
+      "steps": [
+        {
+          "label": "where the player started jumping",
+          "mode": "walk",
+          "position": {
+            "x": 339771.28125,
+            "y": 1256.11376953125,
+            "z": -1997.5867919921875
+          }
+        },
+        {
+          "mode": "jumprepeat",
+          "position": {
+            "x": 339861.15625,
+            "y": 1251.6226806640625,
+            "z": -2158.525634765625
+          }
+        },
+        {
+          "mode": "jump",
+          "position": {
+            "x": 339809.875,
+            "y": 1251.485595703125,
+            "z": -2144.908203125
+          }
+        }
+      ],
+      "successes": 0,
+      "uses": 0
+    },
+    {
+      "destination": {
+        "x": 339960.1875,
+        "y": 1251.6439208984375,
+        "z": -2030.6546630859375
+      },
+      "destinationRadius": 20,
+      "failures": 0,
+      "gain": -0.02783203125,
+      "id": "R1613",
+      "kind": "around",
+      "length": 57.02083110809326,
+      "name": "Wall / corner (walk around)",
+      "observed": 1,
+      "obstacle": "Wall / corner (walk around)",
+      "obstaclePos": {
+        "x": 340013.3125,
+        "y": 1252.4525146484375,
+        "z": -2003.546630859375
+      },
+      "radius": 14,
+      "reversible": true,
+      "score": 1,
+      "side": -1,
+      "source": "player",
+      "start": {
+        "x": 339919.5,
+        "y": 1251.6717529296875,
+        "z": -2069.52587890625
+      },
+      "steps": [
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339919.5,
+            "y": 1251.6717529296875,
+            "z": -2069.52587890625
+          }
+        },
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339943.03125,
+            "y": 1251.5084228515625,
+            "z": -2052.891845703125
+          }
+        },
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339949.625,
+            "y": 1251.4525146484375,
+            "z": -2046.31396484375
+          }
+        },
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339960.1875,
+            "y": 1251.6439208984375,
+            "z": -2030.6546630859375
+          }
+        }
+      ],
+      "successes": 0,
+      "uses": 0
+    },
+    {
+      "destination": {
+        "x": 340832.25,
+        "y": 1252.0477294921875,
+        "z": -1223.0692138671875
+      },
+      "destinationRadius": 20,
+      "failures": 0,
+      "gain": 0.0772705078125,
+      "id": "R1614",
+      "kind": "around",
+      "length": 27.308528423309326,
+      "name": "Wall / corner (walk around)",
+      "observed": 1,
+      "obstacle": "Wall / corner (walk around)",
+      "obstaclePos": {
+        "x": 340808.84375,
+        "y": 1257.4927978515625,
+        "z": -1214.7845458984375
+      },
+      "radius": 14,
+      "reversible": true,
+      "score": 1,
+      "side": 1,
+      "source": "player",
+      "start": {
+        "x": 340806.8125,
+        "y": 1251.970458984375,
+        "z": -1216.4571533203125
+      },
+      "steps": [
+        {
+          "mode": "walk",
+          "position": {
+            "x": 340806.8125,
+            "y": 1251.970458984375,
+            "z": -1216.4571533203125
+          }
+        },
+        {
+          "mode": "walk",
+          "position": {
+            "x": 340811.1875,
+            "y": 1251.9417724609375,
+            "z": -1214.796875
+          }
+        },
+        {
+          "mode": "walk",
+          "position": {
+            "x": 340832.25,
+            "y": 1252.0477294921875,
+            "z": -1223.0692138671875
+          }
+        }
+      ],
+      "successes": 0,
+      "uses": 0
+    },
+    {
+      "destination": {
+        "x": 339132.1875,
+        "y": 1251.4490966796875,
+        "z": -2099.304931640625
+      },
+      "destinationRadius": 20,
+      "failures": 0,
+      "gain": -0.579345703125,
+      "id": "R1615",
+      "kind": "around",
+      "length": 24.247844696044922,
+      "name": "Wall / corner (walk around)",
+      "observed": 1,
+      "obstacle": "Wall / corner (walk around)",
+      "obstaclePos": {
+        "x": 339128.5,
+        "y": 1252.525390625,
+        "z": -2145.818359375
+      },
+      "radius": 14,
+      "reversible": true,
+      "score": 1,
+      "side": 1,
+      "source": "player",
+      "start": {
+        "x": 339124.96875,
+        "y": 1252.0284423828125,
+        "z": -2110.90673828125
+      },
+      "steps": [
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339124.96875,
+            "y": 1252.0284423828125,
+            "z": -2110.90673828125
+          }
+        },
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339125.375,
+            "y": 1251.6148681640625,
+            "z": -2094.82470703125
+          }
+        },
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339132.1875,
+            "y": 1251.4490966796875,
+            "z": -2099.304931640625
+          }
+        }
+      ],
+      "successes": 0,
+      "uses": 0
+    },
+    {
+      "destination": {
+        "x": 339388.96875,
+        "y": 1252.7041015625,
+        "z": -2493.774658203125
+      },
+      "destinationRadius": 20,
+      "failures": 0,
+      "gain": 0.84765625,
+      "id": "R1616",
+      "kind": "jump",
+      "length": 418.8686218261719,
+      "name": "Barrier (jump over)",
+      "observed": 1,
+      "obstacle": "Barrier (jump over)",
+      "obstaclePos": {
+        "x": 339149.0625,
+        "y": 1255.372802734375,
+        "z": -2199.797607421875
+      },
+      "radius": 14,
+      "reversible": false,
+      "score": 1,
+      "side": 0,
+      "source": "player",
+      "start": {
+        "x": 339124.9375,
+        "y": 1251.8564453125,
+        "z": -2168.601318359375
+      },
+      "steps": [
+        {
+          "label": "where the player started jumping",
+          "mode": "walk",
+          "position": {
+            "x": 339124.9375,
+            "y": 1251.8564453125,
+            "z": -2168.601318359375
+          }
+        },
+        {
+          "mode": "jumprepeat",
+          "position": {
+            "x": 339388.96875,
+            "y": 1252.7041015625,
+            "z": -2493.774658203125
+          }
+        }
+      ],
+      "successes": 0,
+      "uses": 0
+    },
+    {
+      "destination": {
+        "x": 339585.65625,
+        "y": 1249.24658203125,
+        "z": -2554.9619140625
+      },
+      "destinationRadius": 20,
+      "failures": 0,
+      "gain": -0.8929443359375,
+      "id": "R1617",
+      "kind": "around",
+      "length": 35.38765239715576,
+      "name": "Wall / corner (walk around)",
+      "observed": 1,
+      "obstacle": "Wall / corner (walk around)",
+      "obstaclePos": {
+        "x": 339555.75,
+        "y": 1250.6312255859375,
+        "z": -2525.49853515625
+      },
+      "radius": 14,
+      "reversible": true,
+      "score": 1,
+      "side": 1,
+      "source": "player",
+      "start": {
+        "x": 339559.34375,
+        "y": 1250.1395263671875,
+        "z": -2533.06494140625
+      },
+      "steps": [
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339559.34375,
+            "y": 1250.1395263671875,
+            "z": -2533.06494140625
+          }
+        },
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339570.09375,
+            "y": 1249.96435546875,
+            "z": -2536.72216796875
+          }
+        },
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339578.3125,
+            "y": 1249.6312255859375,
+            "z": -2545.23779296875
+          }
+        },
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339585.65625,
+            "y": 1249.24658203125,
+            "z": -2554.9619140625
+          }
+        }
+      ],
+      "successes": 0,
+      "uses": 0
+    },
+    {
+      "destination": {
+        "x": 339547.5,
+        "y": 1250.0838623046875,
+        "z": -2533.001953125
+      },
+      "destinationRadius": 20,
+      "failures": 0,
+      "gain": -0.660400390625,
+      "id": "R1618",
+      "kind": "around",
+      "length": 23.283384323120117,
+      "name": "Wall / corner (walk around)",
+      "observed": 1,
+      "obstacle": "Wall / corner (walk around)",
+      "obstaclePos": {
+        "x": 339537.90625,
+        "y": 1251.1959228515625,
+        "z": -2504.5166015625
+      },
+      "radius": 14,
+      "reversible": true,
+      "score": 1,
+      "side": -1,
+      "source": "player",
+      "start": {
+        "x": 339527.15625,
+        "y": 1250.7442626953125,
+        "z": -2524.576416015625
+      },
+      "steps": [
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339527.15625,
+            "y": 1250.7442626953125,
+            "z": -2524.576416015625
+          }
+        },
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339535.875,
+            "y": 1250.4547119140625,
+            "z": -2532.2666015625
+          }
+        },
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339547.5,
+            "y": 1250.0838623046875,
+            "z": -2533.001953125
+          }
+        }
+      ],
+      "successes": 0,
+      "uses": 0
+    },
+    {
+      "destination": {
+        "x": 339539.09375,
+        "y": 1251.7525634765625,
+        "z": -2333.4912109375
+      },
+      "destinationRadius": 20,
+      "failures": 0,
+      "gain": -0.1409912109375,
+      "id": "R1619",
+      "kind": "around",
+      "length": 62.11854076385498,
+      "name": "Wall / corner (walk around)",
+      "observed": 1,
+      "obstacle": "Wall / corner (walk around)",
+      "obstaclePos": {
+        "x": 339545.59375,
+        "y": 1252.44921875,
+        "z": -2325.51025390625
+      },
+      "radius": 14,
+      "reversible": true,
+      "score": 1,
+      "side": 1,
+      "source": "player",
+      "start": {
+        "x": 339533.65625,
+        "y": 1251.8935546875,
+        "z": -2378.95703125
+      },
+      "steps": [
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339533.65625,
+            "y": 1251.8935546875,
+            "z": -2378.95703125
+          }
+        },
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339534.53125,
+            "y": 1251.877197265625,
+            "z": -2380.114013671875
+          }
+        },
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339534.65625,
+            "y": 1251.7332763671875,
+            "z": -2386.76123046875
+          }
+        },
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339534.6875,
+            "y": 1251.44921875,
+            "z": -2350.822509765625
+          }
+        },
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339535.71875,
+            "y": 1251.6119384765625,
+            "z": -2341.42822265625
+          }
+        },
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339539.09375,
+            "y": 1251.7525634765625,
+            "z": -2333.4912109375
+          }
+        }
+      ],
+      "successes": 0,
+      "uses": 0
+    },
+    {
+      "destination": {
+        "x": 339562.78125,
+        "y": 1251.73046875,
+        "z": -2307.02880859375
+      },
+      "destinationRadius": 20,
+      "failures": 0,
+      "gain": -0.0135498046875,
+      "id": "R1620",
+      "kind": "around",
+      "length": 25.051949501037598,
+      "name": "Wall / corner (walk around)",
+      "observed": 1,
+      "obstacle": "Wall / corner (walk around)",
+      "obstaclePos": {
+        "x": 339545.375,
+        "y": 1252.7376708984375,
+        "z": -2324.392578125
+      },
+      "radius": 14,
+      "reversible": true,
+      "score": 1,
+      "side": -1,
+      "source": "player",
+      "start": {
+        "x": 339554.5,
+        "y": 1251.7440185546875,
+        "z": -2319.4306640625
+      },
+      "steps": [
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339554.5,
+            "y": 1251.7440185546875,
+            "z": -2319.4306640625
+          }
+        },
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339561.5625,
+            "y": 1251.749755859375,
+            "z": -2313.205078125
+          }
+        },
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339566.75,
+            "y": 1251.732421875,
+            "z": -2307.087646484375
+          }
+        },
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339566.46875,
+            "y": 1251.7376708984375,
+            "z": -2305.988037109375
+          }
+        },
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339564.40625,
+            "y": 1251.72412109375,
+            "z": -2304.08642578125
+          }
+        },
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339563.375,
+            "y": 1251.722412109375,
+            "z": -2304.556396484375
+          }
+        },
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339562.78125,
+            "y": 1251.73046875,
+            "z": -2307.02880859375
+          }
+        }
+      ],
+      "successes": 0,
+      "uses": 0
+    },
+    {
+      "destination": {
+        "x": 339561.78125,
+        "y": 1251.73046875,
+        "z": -2308.304931640625
+      },
+      "destinationRadius": 20,
+      "failures": 0,
+      "gain": -0.0469970703125,
+      "id": "R1621",
+      "kind": "around",
+      "length": 30.605403900146484,
+      "name": "Wall / corner (walk around)",
+      "observed": 1,
+      "obstacle": "Wall / corner (walk around)",
+      "obstaclePos": {
+        "x": 339546.15625,
+        "y": 1252.727294921875,
+        "z": -2324.39013671875
+      },
+      "radius": 14,
+      "reversible": true,
+      "score": 1,
+      "side": -1,
+      "source": "player",
+      "start": {
+        "x": 339538.1875,
+        "y": 1251.7774658203125,
+        "z": -2327.5791015625
+      },
+      "steps": [
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339538.1875,
+            "y": 1251.7774658203125,
+            "z": -2327.5791015625
+          }
+        },
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339549.5,
+            "y": 1251.727294921875,
+            "z": -2320.209716796875
+          }
+        },
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339561.78125,
+            "y": 1251.73046875,
+            "z": -2308.304931640625
+          }
+        }
+      ],
+      "successes": 0,
+      "uses": 0
+    },
+    {
+      "destination": {
+        "x": 339552.9375,
+        "y": 1251.765625,
+        "z": -2326.65771484375
+      },
+      "destinationRadius": 20,
+      "failures": 0,
+      "gain": -0.00927734375,
+      "id": "R1622",
+      "kind": "around",
+      "length": 24.30568218231201,
+      "name": "Wall / corner (walk around)",
+      "observed": 1,
+      "obstacle": "Wall / corner (walk around)",
+      "obstaclePos": {
+        "x": 339545.375,
+        "y": 1252.765625,
+        "z": -2325.164794921875
+      },
+      "radius": 14,
+      "reversible": true,
+      "score": 1,
+      "side": -1,
+      "source": "player",
+      "start": {
+        "x": 339534.03125,
+        "y": 1251.77490234375,
+        "z": -2330.555908203125
+      },
+      "steps": [
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339534.03125,
+            "y": 1251.77490234375,
+            "z": -2330.555908203125
+          }
+        },
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339532.6875,
+            "y": 1251.7513427734375,
+            "z": -2332.1015625
+          }
+        },
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339535.875,
+            "y": 1251.76171875,
+            "z": -2333.96923828125
+          }
+        },
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339552.9375,
+            "y": 1251.765625,
+            "z": -2326.65771484375
+          }
+        }
+      ],
+      "successes": 0,
+      "uses": 0
+    },
+    {
+      "destination": {
+        "x": 339546.625,
+        "y": 1251.744140625,
+        "z": -2336.15869140625
+      },
+      "destinationRadius": 20,
+      "failures": 0,
+      "gain": 0.035400390625,
+      "id": "R1623",
+      "kind": "around",
+      "length": 18.90352153778076,
+      "name": "Wall / corner (walk around)",
+      "observed": 1,
+      "obstacle": "Wall / corner (walk around)",
+      "obstaclePos": {
+        "x": 339545.21875,
+        "y": 1252.708740234375,
+        "z": -2324.945556640625
+      },
+      "radius": 14,
+      "reversible": true,
+      "score": 1,
+      "side": -1,
+      "source": "player",
+      "start": {
+        "x": 339528.46875,
+        "y": 1251.708740234375,
+        "z": -2331.431884765625
+      },
+      "steps": [
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339528.46875,
+            "y": 1251.708740234375,
+            "z": -2331.431884765625
+          }
+        },
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339537.53125,
+            "y": 1251.7550048828125,
+            "z": -2334.9853515625
+          }
+        },
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339546.625,
+            "y": 1251.744140625,
+            "z": -2336.15869140625
+          }
+        }
+      ],
+      "successes": 0,
+      "uses": 0
+    },
+    {
+      "destination": {
+        "x": 339584.5625,
+        "y": 1251.77490234375,
+        "z": -2296.915771484375
+      },
+      "destinationRadius": 20,
+      "failures": 0,
+      "gain": 0.4462890625,
+      "id": "R1624",
+      "kind": "around",
+      "length": 48.82651329040527,
+      "name": "Wall / corner (walk around)",
+      "observed": 1,
+      "obstacle": "Wall / corner (walk around)",
+      "obstaclePos": {
+        "x": 339584.3125,
+        "y": 1252.7327880859375,
+        "z": -2294.37109375
+      },
+      "radius": 14,
+      "reversible": true,
+      "score": 1,
+      "side": 1,
+      "source": "player",
+      "start": {
+        "x": 339554.65625,
+        "y": 1251.32861328125,
+        "z": -2333.28662109375
+      },
+      "steps": [
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339554.65625,
+            "y": 1251.32861328125,
+            "z": -2333.28662109375
+          }
+        },
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339560.75,
+            "y": 1251.302978515625,
+            "z": -2326.3603515625
+          }
+        },
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339567.90625,
+            "y": 1251.7518310546875,
+            "z": -2309.182861328125
+          }
+        },
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339574.71875,
+            "y": 1251.7513427734375,
+            "z": -2301.96923828125
+          }
+        },
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339584.5625,
+            "y": 1251.77490234375,
+            "z": -2296.915771484375
+          }
+        }
+      ],
+      "successes": 0,
+      "uses": 0
+    },
+    {
+      "destination": {
+        "x": 339571.21875,
+        "y": 1251.361572265625,
+        "z": -2318.920654296875
+      },
+      "destinationRadius": 20,
+      "failures": 0,
+      "gain": -0.3995361328125,
+      "id": "R1625",
+      "kind": "around",
+      "length": 36.54621982574463,
+      "name": "Wall / corner (walk around)",
+      "observed": 1,
+      "obstacle": "Wall / corner (walk around)",
+      "obstaclePos": {
+        "x": 339546.5,
+        "y": 1252.4466552734375,
+        "z": -2324.58154296875
+      },
+      "radius": 14,
+      "reversible": true,
+      "score": 1,
+      "side": -1,
+      "source": "player",
+      "start": {
+        "x": 339537.5625,
+        "y": 1251.7611083984375,
+        "z": -2332.902587890625
+      },
+      "steps": [
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339537.5625,
+            "y": 1251.7611083984375,
+            "z": -2332.902587890625
+          }
+        },
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339549.25,
+            "y": 1251.762939453125,
+            "z": -2329.411865234375
+          }
+        },
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339571.21875,
+            "y": 1251.361572265625,
+            "z": -2318.920654296875
+          }
+        }
+      ],
+      "successes": 0,
+      "uses": 0
+    },
+    {
+      "destination": {
+        "x": 339465.5,
+        "y": 1250.684814453125,
+        "z": -2272.932861328125
+      },
+      "destinationRadius": 20,
+      "failures": 0,
+      "gain": 5.2159423828125,
+      "id": "R1626",
+      "kind": "jump",
+      "length": 5.625587463378906,
+      "name": "Elevated terrain (climb)",
+      "observed": 1,
+      "obstacle": "Elevated terrain (climb)",
+      "obstaclePos": {
+        "x": 339465.375,
+        "y": 1248.076904296875,
+        "z": -2271.88671875
+      },
+      "radius": 14,
+      "reversible": false,
+      "score": 1,
+      "side": 0,
+      "source": "player",
+      "start": {
+        "x": 339465.25,
+        "y": 1245.4688720703125,
+        "z": -2270.84033203125
+      },
+      "steps": [
+        {
+          "label": "where the player started jumping",
+          "mode": "walk",
+          "position": {
+            "x": 339465.25,
+            "y": 1245.4688720703125,
+            "z": -2270.84033203125
+          }
+        },
+        {
+          "mode": "jump",
+          "position": {
+            "x": 339465.5,
+            "y": 1250.684814453125,
+            "z": -2272.932861328125
+          }
+        }
+      ],
+      "successes": 0,
+      "uses": 0
+    },
+    {
+      "destination": {
+        "x": 340982.28125,
+        "y": 1252.89892578125,
+        "z": -2539.7890625
+      },
+      "destinationRadius": 20,
+      "failures": 0,
+      "gain": -4.1107177734375,
+      "id": "R1631",
+      "kind": "jump",
+      "length": 46.644840240478516,
+      "name": "Barrier (jump over)",
+      "observed": 1,
+      "obstacle": "Barrier (jump over)",
+      "obstaclePos": {
+        "x": 340980.40625,
+        "y": 1259.8675537109375,
+        "z": -2539.218017578125
+      },
+      "radius": 14,
+      "reversible": false,
+      "score": 1,
+      "side": 0,
+      "source": "player",
+      "start": {
+        "x": 340989.15625,
+        "y": 1257.0096435546875,
+        "z": -2493.837158203125
+      },
+      "steps": [
+        {
+          "label": "where the player started jumping",
+          "mode": "walk",
+          "position": {
+            "x": 340989.15625,
+            "y": 1257.0096435546875,
+            "z": -2493.837158203125
+          }
+        },
+        {
+          "mode": "jump",
+          "position": {
+            "x": 340982.28125,
+            "y": 1252.89892578125,
+            "z": -2539.7890625
+          }
+        }
+      ],
+      "successes": 0,
+      "uses": 0
+    },
+    {
+      "destination": {
+        "x": 340585.625,
+        "y": 1285.0216064453125,
+        "z": -2431.5322265625
+      },
+      "destinationRadius": 20,
+      "failures": 0,
+      "gain": 36.6402587890625,
+      "id": "R1632",
+      "kind": "jump",
+      "length": 232.45901489257812,
+      "name": "Elevated terrain (climb)",
+      "observed": 1,
+      "obstacle": "Elevated terrain (climb)",
+      "obstaclePos": {
+        "x": 340783.46875,
+        "y": 1250.5113525390625,
+        "z": -2522.008056640625
+      },
+      "radius": 14,
+      "reversible": false,
+      "score": 1,
+      "side": 0,
+      "source": "player",
+      "start": {
+        "x": 340793.53125,
+        "y": 1248.38134765625,
+        "z": -2528.844482421875
+      },
+      "steps": [
+        {
+          "label": "where the player started jumping",
+          "mode": "walk",
+          "position": {
+            "x": 340793.53125,
+            "y": 1248.38134765625,
+            "z": -2528.844482421875
+          }
+        },
+        {
+          "mode": "jumprepeat",
+          "position": {
+            "x": 340585.625,
+            "y": 1285.0216064453125,
+            "z": -2431.5322265625
+          }
+        }
+      ],
+      "successes": 0,
+      "uses": 0
+    },
+    {
+      "destination": {
+        "x": 340166.09375,
+        "y": 1283.218017578125,
+        "z": -2339.409423828125
+      },
+      "destinationRadius": 20,
+      "failures": 0,
+      "gain": -1.8546142578125,
+      "id": "R1633",
+      "kind": "jump",
+      "length": 425.8180847167969,
+      "name": "Barrier (jump over)",
+      "observed": 1,
+      "obstacle": "Barrier (jump over)",
+      "obstaclePos": {
+        "x": 340579.65625,
+        "y": 1287.4486083984375,
+        "z": -2429.60693359375
+      },
+      "radius": 14,
+      "reversible": false,
+      "score": 1,
+      "side": 0,
+      "source": "player",
+      "start": {
+        "x": 340581.78125,
+        "y": 1285.0726318359375,
+        "z": -2431.721435546875
+      },
+      "steps": [
+        {
+          "label": "where the player started jumping",
+          "mode": "walk",
+          "position": {
+            "x": 340581.78125,
+            "y": 1285.0726318359375,
+            "z": -2431.721435546875
+          }
+        },
+        {
+          "mode": "jumprepeat",
+          "position": {
+            "x": 340166.09375,
+            "y": 1283.218017578125,
+            "z": -2339.409423828125
+          }
+        }
+      ],
+      "successes": 0,
+      "uses": 0
+    },
+    {
+      "destination": {
+        "x": 339360.1875,
+        "y": 1252.4459228515625,
+        "z": -1944.226806640625
+      },
+      "destinationRadius": 20,
+      "failures": 0,
+      "gain": 1.2508544921875,
+      "id": "R1634",
+      "kind": "jump",
+      "length": 681.3626403808594,
+      "name": "Barrier (jump over)",
+      "observed": 1,
+      "obstacle": "Barrier (jump over)",
+      "obstaclePos": {
+        "x": 339858.15625,
+        "y": 1253.5479736328125,
+        "z": -2146.821044921875
+      },
+      "radius": 14,
+      "reversible": false,
+      "score": 1,
+      "side": 0,
+      "source": "player",
+      "start": {
+        "x": 339861.6875,
+        "y": 1251.195068359375,
+        "z": -2150.351806640625
+      },
+      "steps": [
+        {
+          "label": "where the player started jumping",
+          "mode": "walk",
+          "position": {
+            "x": 339861.6875,
+            "y": 1251.195068359375,
+            "z": -2150.351806640625
+          }
+        },
+        {
+          "mode": "jumprepeat",
+          "position": {
+            "x": 339608.53125,
+            "y": 1261.353759765625,
+            "z": -1952.7239990234375
+          }
+        },
+        {
+          "mode": "jumprepeat",
+          "position": {
+            "x": 339391.8125,
+            "y": 1252.03173828125,
+            "z": -2058.59716796875
+          }
+        },
+        {
+          "mode": "jump",
+          "position": {
+            "x": 339360.1875,
+            "y": 1252.4459228515625,
+            "z": -1944.226806640625
+          }
+        }
+      ],
+      "successes": 0,
+      "uses": 0
+    },
+    {
+      "destination": {
+        "x": 339570.90625,
+        "y": 1255.1593017578125,
+        "z": -1869.1741943359375
+      },
+      "destinationRadius": 20,
+      "failures": 0,
+      "gain": 3.84765625,
+      "id": "R1635",
+      "kind": "jump",
+      "length": 115.35037994384766,
+      "name": "Elevated terrain (climb)",
+      "observed": 1,
+      "obstacle": "Elevated terrain (climb)",
+      "obstaclePos": {
+        "x": 339536.625,
+        "y": 1253.2354736328125,
+        "z": -1822.832763671875
+      },
+      "radius": 14,
+      "reversible": false,
+      "score": 1,
+      "side": 0,
+      "source": "player",
+      "start": {
+        "x": 339502.34375,
+        "y": 1251.3116455078125,
+        "z": -1776.491455078125
+      },
+      "steps": [
+        {
+          "label": "where the player started jumping",
+          "mode": "walk",
+          "position": {
+            "x": 339502.34375,
+            "y": 1251.3116455078125,
+            "z": -1776.491455078125
+          }
+        },
+        {
+          "mode": "jumprepeat",
+          "position": {
+            "x": 339570.90625,
+            "y": 1255.1593017578125,
+            "z": -1869.1741943359375
+          }
+        }
+      ],
+      "successes": 0,
+      "uses": 0
+    },
+    {
+      "destination": {
+        "x": 339557.46875,
+        "y": 1252.683837890625,
+        "z": -1838.1878662109375
+      },
+      "destinationRadius": 20,
+      "failures": 0,
+      "gain": 1.074462890625,
+      "id": "R1636",
+      "kind": "around",
+      "length": 12.662601232528687,
+      "name": "Wall / corner (walk around)",
+      "observed": 1,
+      "obstacle": "Wall / corner (walk around)",
+      "obstaclePos": {
+        "x": 339520.28125,
+        "y": 1254.165771484375,
+        "z": -1864.4827880859375
+      },
+      "radius": 14,
+      "reversible": true,
+      "score": 1,
+      "side": 1,
+      "source": "player",
+      "start": {
+        "x": 339547.28125,
+        "y": 1251.609375,
+        "z": -1841.2982177734375
+      },
+      "steps": [
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339547.28125,
+            "y": 1251.609375,
+            "z": -1841.2982177734375
+          }
+        },
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339551.59375,
+            "y": 1251.6094970703125,
+            "z": -1837.857421875
+          }
+        },
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339554.90625,
+            "y": 1251.563720703125,
+            "z": -1836.1900634765625
+          }
+        },
+        {
+          "mode": "walk",
+          "position": {
+            "x": 339557.46875,
+            "y": 1252.683837890625,
+            "z": -1838.1878662109375
+          }
+        }
+      ],
+      "successes": 0,
+      "uses": 0
+    },
+    {
+      "destination": {
+        "x": 339324.4375,
+        "y": 1252.370849609375,
+        "z": -2440.02685546875
+      },
+      "destinationRadius": 20,
+      "failures": 0,
+      "gain": 0.73828125,
+      "id": "R1637",
+      "kind": "jump",
+      "length": 240.4521026611328,
+      "name": "Barrier (jump over)",
+      "observed": 1,
+      "obstacle": "Barrier (jump over)",
+      "obstaclePos": {
+        "x": 339233.375,
+        "y": 1255.2640380859375,
+        "z": -2237.010009765625
+      },
+      "radius": 14,
+      "reversible": false,
+      "score": 1,
+      "side": 0,
+      "source": "player",
+      "start": {
+        "x": 339226.125,
+        "y": 1251.632568359375,
+        "z": -2220.5927734375
+      },
+      "steps": [
+        {
+          "label": "where the player started jumping",
+          "mode": "walk",
+          "position": {
+            "x": 339226.125,
+            "y": 1251.632568359375,
+            "z": -2220.5927734375
+          }
+        },
+        {
+          "mode": "jump",
+          "position": {
+            "x": 339324.4375,
+            "y": 1252.370849609375,
+            "z": -2440.02685546875
+          }
+        }
+      ],
+      "successes": 0,
+      "uses": 0
+    },
+    {
+      "destination": {
+        "x": 339315.75,
+        "y": 1247.5777587890625,
+        "z": -2658.84033203125
+      },
+      "destinationRadius": 20,
+      "failures": 0,
+      "gain": -4.7930908203125,
+      "id": "R1638",
+      "kind": "jump",
+      "length": 219.03831481933594,
+      "name": "Barrier (jump over)",
+      "observed": 1,
+      "obstacle": "Barrier (jump over)",
+      "obstaclePos": {
+        "x": 339324.125,
+        "y": 1256.8929443359375,
+        "z": -2496.93408203125
+      },
+      "radius": 14,
+      "reversible": false,
+      "score": 1,
+      "side": 0,
+      "source": "player",
+      "start": {
+        "x": 339324.4375,
+        "y": 1252.370849609375,
+        "z": -2440.02685546875
+      },
+      "steps": [
+        {
+          "label": "where the player started jumping",
+          "mode": "walk",
+          "position": {
+            "x": 339324.4375,
+            "y": 1252.370849609375,
+            "z": -2440.02685546875
+          }
+        },
+        {
+          "mode": "jump",
+          "position": {
+            "x": 339315.75,
+            "y": 1247.5777587890625,
+            "z": -2658.84033203125
+          }
+        }
+      ],
+      "successes": 0,
+      "uses": 0
+    },
+    {
+      "destination": {
+        "x": 339368.53125,
+        "y": 1242.774169921875,
+        "z": -2811.27099609375
+      },
+      "destinationRadius": 20,
+      "failures": 0,
+      "gain": -4.8035888671875,
+      "id": "R1639",
+      "kind": "jump",
+      "length": 161.3816680908203,
+      "name": "Barrier (jump over)",
+      "observed": 1,
+      "obstacle": "Barrier (jump over)",
+      "obstaclePos": {
+        "x": 339320.8125,
+        "y": 1251.2484130859375,
+        "z": -2667.675048828125
+      },
+      "radius": 14,
+      "reversible": false,
+      "score": 1,
+      "side": 0,
+      "source": "player",
+      "start": {
+        "x": 339315.75,
+        "y": 1247.5777587890625,
+        "z": -2658.84033203125
+      },
+      "steps": [
+        {
+          "label": "where the player started jumping",
+          "mode": "walk",
+          "position": {
+            "x": 339315.75,
+            "y": 1247.5777587890625,
+            "z": -2658.84033203125
+          }
+        },
+        {
+          "mode": "jump",
+          "position": {
+            "x": 339368.53125,
+            "y": 1242.774169921875,
+            "z": -2811.27099609375
+          }
+        }
+      ],
+      "successes": 0,
+      "uses": 0
+    },
+    {
+      "destination": {
+        "x": 339535.15625,
+        "y": 1238.6444091796875,
+        "z": -2972.603271484375
+      },
+      "destinationRadius": 20,
+      "failures": 0,
+      "gain": -4.1297607421875,
+      "id": "R1640",
+      "kind": "jump",
+      "length": 231.9677734375,
+      "name": "Barrier (jump over)",
+      "observed": 1,
+      "obstacle": "Barrier (jump over)",
+      "obstaclePos": {
+        "x": 339390.8125,
+        "y": 1243.7744140625,
+        "z": -2831.026123046875
+      },
+      "radius": 14,
+      "reversible": false,
+      "score": 1,
+      "side": 0,
+      "source": "player",
+      "start": {
+        "x": 339368.53125,
+        "y": 1242.774169921875,
+        "z": -2811.27099609375
+      },
+      "steps": [
+        {
+          "label": "where the player started jumping",
+          "mode": "walk",
+          "position": {
+            "x": 339368.53125,
+            "y": 1242.774169921875,
+            "z": -2811.27099609375
+          }
+        },
+        {
+          "mode": "jump",
+          "position": {
+            "x": 339535.15625,
+            "y": 1238.6444091796875,
+            "z": -2972.603271484375
+          }
+        }
+      ],
+      "successes": 0,
+      "uses": 0
+    },
+    {
+      "destination": {
+        "x": 339715.5625,
+        "y": 1244.5587158203125,
+        "z": -2843.13916015625
+      },
+      "destinationRadius": 20,
+      "failures": 0,
+      "gain": 5.914306640625,
+      "id": "R1641",
+      "kind": "jump",
+      "length": 222.13137817382812,
+      "name": "Elevated terrain (climb)",
+      "observed": 1,
+      "obstacle": "Elevated terrain (climb)",
+      "obstaclePos": {
+        "x": 339625.375,
+        "y": 1241.6015625,
+        "z": -2907.87109375
+      },
+      "radius": 14,
+      "reversible": false,
+      "score": 1,
+      "side": 0,
+      "source": "player",
+      "start": {
+        "x": 339535.15625,
+        "y": 1238.6444091796875,
+        "z": -2972.603271484375
+      },
+      "steps": [
+        {
+          "label": "where the player started jumping",
+          "mode": "walk",
+          "position": {
+            "x": 339535.15625,
+            "y": 1238.6444091796875,
+            "z": -2972.603271484375
+          }
+        },
+        {
+          "mode": "jump",
+          "position": {
+            "x": 339715.5625,
+            "y": 1244.5587158203125,
+            "z": -2843.13916015625
+          }
+        }
+      ],
+      "successes": 0,
+      "uses": 0
+    },
+    {
+      "destination": {
+        "x": 340024.0625,
+        "y": 1245.9337158203125,
+        "z": -2728.82958984375
+      },
+      "destinationRadius": 20,
+      "failures": 0,
+      "gain": 1.375,
+      "id": "R1642",
+      "kind": "jump",
+      "length": 328.9997253417969,
+      "name": "Barrier (jump over)",
+      "observed": 1,
+      "obstacle": "Barrier (jump over)",
+      "obstaclePos": {
+        "x": 339876.59375,
+        "y": 1249.8031005859375,
+        "z": -2781.415283203125
+      },
+      "radius": 14,
+      "reversible": false,
+      "score": 1,
+      "side": 0,
+      "source": "player",
+      "start": {
+        "x": 339715.5625,
+        "y": 1244.5587158203125,
+        "z": -2843.13916015625
+      },
+      "steps": [
+        {
+          "label": "where the player started jumping",
+          "mode": "walk",
+          "position": {
+            "x": 339715.5625,
+            "y": 1244.5587158203125,
+            "z": -2843.13916015625
+          }
+        },
+        {
+          "mode": "jumprepeat",
+          "position": {
+            "x": 340024.0625,
+            "y": 1245.9337158203125,
+            "z": -2728.82958984375
+          }
+        }
+      ],
+      "successes": 0,
+      "uses": 0
+    },
+    {
+      "destination": {
+        "x": 340614.78125,
+        "y": 1252.568603515625,
+        "z": -2318.55859375
+      },
+      "destinationRadius": 20,
+      "failures": 0,
+      "gain": 8.75341796875,
+      "id": "R1643",
+      "kind": "jump",
+      "length": 317.20538330078125,
+      "name": "Elevated terrain (climb)",
+      "observed": 1,
+      "obstacle": "Elevated terrain (climb)",
+      "obstaclePos": {
+        "x": 340502.6875,
+        "y": 1248.19189453125,
+        "z": -2430.693115234375
+      },
+      "radius": 14,
+      "reversible": false,
+      "score": 1,
+      "side": 0,
+      "source": "player",
+      "start": {
+        "x": 340390.625,
+        "y": 1243.815185546875,
+        "z": -2542.82763671875
+      },
+      "steps": [
+        {
+          "label": "where the player started jumping",
+          "mode": "walk",
+          "position": {
+            "x": 340390.625,
+            "y": 1243.815185546875,
+            "z": -2542.82763671875
+          }
+        },
+        {
+          "mode": "jumprepeat",
+          "position": {
+            "x": 340614.78125,
+            "y": 1252.568603515625,
+            "z": -2318.55859375
+          }
+        }
+      ],
+      "successes": 0,
+      "uses": 0
+    },
+    {
+      "destination": {
+        "x": 340881.3125,
+        "y": 1264.8592529296875,
+        "z": -1695.8331298828125
+      },
+      "destinationRadius": 20,
+      "failures": 0,
+      "gain": 12.2906494140625,
+      "id": "R1644",
+      "kind": "jump",
+      "length": 677.4783935546875,
+      "name": "Elevated terrain (climb)",
+      "observed": 1,
+      "obstacle": "Elevated terrain (climb)",
+      "obstaclePos": {
+        "x": 340651.1875,
+        "y": 1258.1005859375,
+        "z": -2228.689208984375
+      },
+      "radius": 14,
+      "reversible": false,
+      "score": 1,
+      "side": 0,
+      "source": "player",
+      "start": {
+        "x": 340614.78125,
+        "y": 1252.568603515625,
+        "z": -2318.55859375
+      },
+      "steps": [
+        {
+          "label": "where the player started jumping",
+          "mode": "walk",
+          "position": {
+            "x": 340614.78125,
+            "y": 1252.568603515625,
+            "z": -2318.55859375
+          }
+        },
+        {
+          "mode": "jumprepeat",
+          "position": {
+            "x": 340881.3125,
+            "y": 1264.8592529296875,
+            "z": -1695.8331298828125
+          }
+        }
+      ],
+      "successes": 0,
+      "uses": 0
+    },
+    {
+      "destination": {
+        "x": 340750.4375,
+        "y": 1271.3109130859375,
+        "z": -1419.91552734375
+      },
+      "destinationRadius": 20,
+      "failures": 0,
+      "gain": 6.45166015625,
+      "id": "R1645",
+      "kind": "jump",
+      "length": 317.6973934173584,
+      "name": "Elevated terrain (climb)",
+      "observed": 1,
+      "obstacle": "Elevated terrain (climb)",
+      "obstaclePos": {
+        "x": 340826.96875,
+        "y": 1265.8592529296875,
+        "z": -1585.7728271484375
+      },
+      "radius": 14,
+      "reversible": false,
+      "score": 1,
+      "side": 0,
+      "source": "player",
+      "start": {
+        "x": 340881.3125,
+        "y": 1264.8592529296875,
+        "z": -1695.8331298828125
+      },
+      "steps": [
+        {
+          "label": "where the player started jumping",
+          "mode": "walk",
+          "position": {
+            "x": 340881.3125,
+            "y": 1264.8592529296875,
+            "z": -1695.8331298828125
+          }
+        },
+        {
+          "mode": "jumprepeat",
+          "position": {
+            "x": 340754.46875,
+            "y": 1256.7615966796875,
+            "z": -1421.289794921875
+          }
+        },
+        {
+          "mode": "jump",
+          "position": {
+            "x": 340750.4375,
+            "y": 1271.3109130859375,
+            "z": -1419.91552734375
+          }
+        }
+      ],
+      "successes": 0,
+      "uses": 0
+    },
+    {
+      "destination": {
+        "x": 340117.40625,
+        "y": 1252.489990234375,
+        "z": -1338.07080078125
+      },
+      "destinationRadius": 20,
+      "failures": 0,
+      "gain": -18.8209228515625,
+      "id": "R1646",
+      "kind": "jump",
+      "length": 771.2332763671875,
+      "name": "Barrier (jump over)",
+      "observed": 1,
+      "obstacle": "Barrier (jump over)",
+      "obstaclePos": {
+        "x": 340555.5,
+        "y": 1275.274658203125,
+        "z": -1396.6591796875
+      },
+      "radius": 14,
+      "reversible": false,
+      "score": 1,
+      "side": 0,
+      "source": "player",
+      "start": {
+        "x": 340750.4375,
+        "y": 1271.3109130859375,
+        "z": -1419.91552734375
+      },
+      "steps": [
+        {
+          "label": "where the player started jumping",
+          "mode": "walk",
+          "position": {
+            "x": 340750.4375,
+            "y": 1271.3109130859375,
+            "z": -1419.91552734375
+          }
+        },
+        {
+          "mode": "jump",
+          "position": {
+            "x": 340684.5,
+            "y": 1251.799560546875,
+            "z": -1237.1898193359375
+          }
+        },
+        {
+          "mode": "jumprepeat",
+          "position": {
+            "x": 340117.40625,
+            "y": 1252.489990234375,
+            "z": -1338.07080078125
+          }
+        }
+      ],
+      "successes": 0,
+      "uses": 0
+    },
+    {
+      "destination": {
+        "x": 339831.84375,
+        "y": 1259.2352294921875,
+        "z": -1232.20947265625
+      },
+      "destinationRadius": 20,
+      "failures": 0,
+      "gain": 6.7452392578125,
+      "id": "R1647",
+      "kind": "jump",
+      "length": 304.62774658203125,
+      "name": "Elevated terrain (climb)",
+      "observed": 1,
+      "obstacle": "Elevated terrain (climb)",
+      "obstaclePos": {
+        "x": 339992.5625,
+        "y": 1255.494873046875,
+        "z": -1293.848876953125
+      },
+      "radius": 14,
+      "reversible": false,
+      "score": 1,
+      "side": 0,
+      "source": "player",
+      "start": {
+        "x": 340117.40625,
+        "y": 1252.489990234375,
+        "z": -1338.07080078125
+      },
+      "steps": [
+        {
+          "label": "where the player started jumping",
+          "mode": "walk",
+          "position": {
+            "x": 340117.40625,
+            "y": 1252.489990234375,
+            "z": -1338.07080078125
+          }
+        },
+        {
+          "mode": "jumprepeat",
+          "position": {
+            "x": 339831.84375,
+            "y": 1259.2352294921875,
+            "z": -1232.20947265625
+          }
+        }
+      ],
+      "successes": 0,
+      "uses": 0
+    },
+    {
+      "destination": {
+        "x": 339756.59375,
+        "y": 1272.271240234375,
+        "z": -1280.799072265625
+      },
+      "destinationRadius": 20,
+      "failures": 0,
+      "gain": 13.0360107421875,
+      "id": "R1648",
+      "kind": "jump",
+      "length": 90.5176773071289,
+      "name": "Elevated terrain (climb)",
+      "observed": 1,
+      "obstacle": "Elevated terrain (climb)",
+      "obstaclePos": {
+        "x": 339823.53125,
+        "y": 1263.9510498046875,
+        "z": -1239.8623046875
+      },
+      "radius": 14,
+      "reversible": false,
+      "score": 1,
+      "side": 0,
+      "source": "player",
+      "start": {
+        "x": 339831.84375,
+        "y": 1259.2352294921875,
+        "z": -1232.20947265625
+      },
+      "steps": [
+        {
+          "label": "where the player started jumping",
+          "mode": "walk",
+          "position": {
+            "x": 339831.84375,
+            "y": 1259.2352294921875,
+            "z": -1232.20947265625
+          }
+        },
+        {
+          "mode": "jump",
+          "position": {
+            "x": 339756.59375,
+            "y": 1272.271240234375,
+            "z": -1280.799072265625
+          }
+        }
+      ],
+      "successes": 0,
+      "uses": 0
+    },
+    {
+      "destination": {
+        "x": 339712.8125,
+        "y": 1254.8333740234375,
+        "z": -1417.6220703125
+      },
+      "destinationRadius": 20,
+      "failures": 0,
+      "gain": -3.19873046875,
+      "id": "R1649",
+      "kind": "jump",
+      "length": 92.85670471191406,
+      "name": "Barrier (jump over)",
+      "observed": 1,
+      "obstacle": "Barrier (jump over)",
+      "obstaclePos": {
+        "x": 339711.21875,
+        "y": 1261.8436279296875,
+        "z": -1416.252685546875
+      },
+      "radius": 14,
+      "reversible": false,
+      "score": 1,
+      "side": 0,
+      "source": "player",
+      "start": {
+        "x": 339737.15625,
+        "y": 1258.0321044921875,
+        "z": -1328.0703125
+      },
+      "steps": [
+        {
+          "label": "where the player started jumping",
+          "mode": "walk",
+          "position": {
+            "x": 339737.15625,
+            "y": 1258.0321044921875,
+            "z": -1328.0703125
+          }
+        },
+        {
+          "mode": "jump",
+          "position": {
+            "x": 339712.8125,
+            "y": 1254.8333740234375,
+            "z": -1417.6220703125
+          }
+        }
+      ],
+      "successes": 0,
+      "uses": 0
+    },
+    {
+      "destination": {
+        "x": 339207.25,
+        "y": 1282.6317138671875,
+        "z": -1840.9415283203125
+      },
+      "destinationRadius": 20,
+      "failures": 0,
+      "gain": 27.79833984375,
+      "id": "R1650",
+      "kind": "jump",
+      "length": 659.9739379882812,
+      "name": "Elevated terrain (climb)",
+      "observed": 1,
+      "obstacle": "Elevated terrain (climb)",
+      "obstaclePos": {
+        "x": 339532.625,
+        "y": 1261.5787353515625,
+        "z": -1570.9732666015625
+      },
+      "radius": 14,
+      "reversible": false,
+      "score": 1,
+      "side": 0,
+      "source": "player",
+      "start": {
+        "x": 339712.8125,
+        "y": 1254.8333740234375,
+        "z": -1417.6220703125
+      },
+      "steps": [
+        {
+          "label": "where the player started jumping",
+          "mode": "walk",
+          "position": {
+            "x": 339712.8125,
+            "y": 1254.8333740234375,
+            "z": -1417.6220703125
+          }
+        },
+        {
+          "mode": "jumprepeat",
+          "position": {
+            "x": 339207.25,
+            "y": 1282.6317138671875,
+            "z": -1840.9415283203125
+          }
+        }
+      ],
+      "successes": 0,
+      "uses": 0
+    }
+  ],
+  "updatedAt": 1796745024
+}
